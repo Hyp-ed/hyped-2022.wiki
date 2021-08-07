@@ -1,1 +1,3 @@
-Welcome to the hyped-2022 wiki!
+Welcome to the hyped-2021 wiki! The idea behind this wiki is to have a central hub of knowledge, so that people can be redirected here if they ever have any questions that other people have already encountered. Topics can include things like how to use git, how to set up a beaglebone, how we use clickup, and a lot more. Check out the sidebar on the right for more!
+
+**Read [this wiki page](https://github.com/Hyp-ed/hyped-2022/wiki/How-to-add-and-edit-pages-on-the-wiki) on how to add and edit the wiki *before* you make any changes, there are some details and quirks with GitHub wikis that you need to be aware of!**
