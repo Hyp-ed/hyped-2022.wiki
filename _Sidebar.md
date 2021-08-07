@@ -10,7 +10,7 @@
 * Technical Guides
   * Contributing
     * [C++ Style Guide](https://hyp-ed.github.io/styleguide/)
-    * [C++ Environment Setup](https://github.com/Hyp-ed/hyped-2022/wiki/CPP-Environment-Setup)
+    * [Getting started with C++](https://github.com/Hyp-ed/hyped-2022/wiki/CPP-Getting-Started)
     * [Using git & GitHub](https://github.com/Hyp-ed/hyped-2022/wiki/Using-git-and-GitHub)
   * BeagleBone Black (BBB)
     * [Linux](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-BBB-on-Linux)
