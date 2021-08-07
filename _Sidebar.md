@@ -4,7 +4,6 @@
 * [How to add and edit pages on the wiki](https://github.com/Hyp-ed/hyped-2022/wiki/How-to-add-and-edit-pages-on-the-wiki)
 * Admin
   * [Our workflow](https://github.com/Hyp-ed/hyped-2022/wiki/Our-workflow)
-  * [Using ClickUp](https://github.com/Hyp-ed/hyped-2022/wiki/Using-ClickUp)
   * [Using Slack](https://github.com/Hyp-ed/hyped-2022/wiki/Using-Slack)
   * [PRs & Code reviews](https://github.com/Hyp-ed/hyped-2022/wiki/Pull-requests-&-Code-reviews)
 * Technical Guides
@@ -12,6 +11,7 @@
     * [C++ Style Guide](https://hyp-ed.github.io/styleguide/)
     * [Getting started with C++](https://github.com/Hyp-ed/hyped-2022/wiki/CPP-Getting-Started)
     * [Using git & GitHub](https://github.com/Hyp-ed/hyped-2022/wiki/Using-git-and-GitHub)
+    * [Setting up VSCode](https://github.com/Hyp-ed/hyped-2022/wiki/Setting-up-VSCode)
   * BeagleBone Black (BBB)
     * [Linux](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-BBB-on-Linux)
     * [Mac](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-BBB-on-Mac)

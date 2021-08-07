@@ -1,16 +1,14 @@
-# Getting started with C++
-
-*This guide does not apply to the 2021 and earlier repositories. [Read more here.](https://github.com/Hyp-ed/hyped-2021/wiki/CPP-Environment-Setup)*
+_This guide does not apply to the 2021 and earlier repositories. [Read more here.](https://github.com/Hyp-ed/hyped-2021/wiki/CPP-Environment-Setup)_
 
 ## Installing everything you need
 
 The following utilities are required to build and test the HYPED code:
 
 1. [LLVM & Clang](https://clang.llvm.org/)
-2. CMake
-3. GNU Make
+2. [CMake](https://cmake.org/)
+3. [GNU Make](https://www.gnu.org/software/make/)
 
-We recommend that you use Visual Studio Code for editting but other IDEs and editors should be fine as well as everything can be done through the command line.
+We recommend that you use [Visual Studio Code](https://code.visualstudio.com/) for editting but other IDEs and editors should be fine as well as everything can be done through the command line.
 
 ### Linux & WSL
 
@@ -37,7 +35,7 @@ $ brew install llvm cmake make
 3. Install the app.
 4. Reboot.
 5. Run WSL and set (and remember) a password.
-5. Follow the [Linux guide](https://github.com/Hyp-ed/hyped-2022/wiki/CPP-Environment-Setup#linux--wsl).
+6. Follow the [Linux guide](https://github.com/Hyp-ed/hyped-2022/wiki/CPP-Environment-Setup#linux--wsl).
 
 ## Building HYPED
 
@@ -72,5 +70,5 @@ $ make -j4 test
 
 to download all the libraries and verify that everything works. This will create a binary called `testrunner` and run it. It may take a while to compile the HYPED code and obtain all the required libraries, though.
 
-Once you are done with this, you can set up VSCode and start editing.
+Once you are done with this, you can [set up VSCode](https://github.com/hyp-d/hyped-2022/wiki/Setting-up-VSCode) and start editing.
 Stay HYPED!
