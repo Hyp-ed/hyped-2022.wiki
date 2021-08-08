@@ -34,11 +34,12 @@
     * [Implementation details](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-Implementation-Details)
     * [Working with the source code](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-Usage)
   * Telemetry
-    * [Reading List](https://github.com/Hyp-ed/hyped-2022/wiki/Reading-List-TLM)
+    * [Reading list](https://github.com/Hyp-ed/hyped-2022/wiki/Reading-List-TLM)
     * [Adding new data points](https://github.com/Hyp-ed/hyped-2022/wiki/Adding-new-data-points)
     * [Using Telemetry and Rockets](https://github.com/Hyp-ed/hyped-2022/wiki/Using-Telemetry-and-Rockets)
   * Configuration
     * [Using the new simulation config system](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-new-simulation-config-system)
+    * [Build system](https://github.com/Hyp-ed/hyped-2022/wiki/Build-system)
   * [Travis Troubleshooting](https://github.com/Hyp-ed/hyped-2022/wiki/Travis-Troubleshooting)
   * [Install VM on Mac](https://github.com/Hyp-ed/hyped-2022/wiki/Install-VM-on-Mac)
   * [Reinstall MacOS Mojave](https://github.com/Hyp-ed/hyped-2022/wiki/Reinstall-MacOs-Mojave)

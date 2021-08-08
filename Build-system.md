@@ -121,6 +121,148 @@ Finally, we use CMake to insert macro definitions into the code. As of right now
 
 ### Building the libraries
 
-Then th
-
 #### Eigen & rapidjson
+
+The first libraries that are being built are rapidjson and Eigen. Both of these are header only, i.e. no source code has to be compiled, so we only need to download them and then tell CMake where it can find the header files. We do this by using the `ExternalProject` package:
+
+```cmake
+include(ExternalProject)
+
+ExternalProject_Add(
+    rapidjson
+    PREFIX "lib/rapidjson"
+    GIT_REPOSITORY "https://github.com/Tencent/rapidjson.git"
+    TIMEOUT 10
+    CMAKE_ARGS
+        -DRAPIDJSON_BUILD_TESTS=OFF
+        -DRAPIDJSON_BUILD_DOC=OFF
+        -DRAPIDJSON_BUILD_EXAMPLES=OFF
+    CONFIGURE_COMMAND ""
+    BUILD_COMMAND ""
+    INSTALL_COMMAND ""
+    UPDATE_COMMAND ""
+)
+ExternalProject_Get_Property(rapidjson source_dir)
+set(RAPIDJSON_INCLUDE_DIR ${source_dir}/include)
+set_target_properties(rapidjson PROPERTIES EXCLUDE_FROM_ALL TRUE)
+```
+
+This clones a git repository and then we define the `${RAPIDJSON_INCLUDE_DIR}` to add it to the include dirs later on.
+
+#### GoogleTest
+
+While the testing library is installed similarly, it requires a bit more work. In order to use it, we need to compile it and link our testrunner binary to it.
+
+```cmake
+include(ExternalProject)
+
+ExternalProject_Add(
+    googletest
+    PREFIX "lib/gtest"
+    GIT_REPOSITORY "https://github.com/google/googletest"
+    TIMEOUT 10
+    INSTALL_COMMAND ""
+)
+
+ExternalProject_Get_Property(googletest source_dir)
+set(GTEST_INCLUDE_DIR ${source_dir}/googletest/include)
+set_target_properties(googletest PROPERTIES EXCLUDE_FROM_ALL TRUE)
+
+ExternalProject_Get_Property(googletest binary_dir)
+set(GTEST_LIBRARY_PATH ${binary_dir}/lib/libgtest.a)
+set(GTEST_LIBRARY gtest)
+add_library(${GTEST_LIBRARY} UNKNOWN IMPORTED)
+set_property(TARGET ${GTEST_LIBRARY} PROPERTY IMPORTED_LOCATION
+                ${GTEST_LIBRARY_PATH} )
+add_dependencies(${GTEST_LIBRARY} googletest)
+set_target_properties(gtest PROPERTIES EXCLUDE_FROM_ALL TRUE)
+```
+
+We have to create a library target that we can later link against. Of course, we don't build the library explicitly so we have to tell CMake "Trust us, it will be there once you've built the external project."
+
+#### Internal libraries
+
+Each subfolder of the `src/` directory is build into a separate library binary. The way to do this is specified in the `CMakeLists.txt` file in each of those directories.
+They all look very similar. In particular, most of the work is done inside this function:
+
+```cmake
+set(ALL_LIBS "data;embrakes;navigation;propulsion;propulsion_can;sensors;state_machine;telemetry;utils;utils_concurrent;utils_io;utils_math")
+function(make_lib target, include_path)
+    file(GLOB headers "${CMAKE_CURRENT_SOURCE_DIR}/*.hpp")
+    file(GLOB code "${CMAKE_CURRENT_SOURCE_DIR}/*.cpp")
+    add_library(${target} STATIC ${headers} ${code})
+    target_include_directories(${target}
+        INTERFACE ${include_path}
+    )
+    set(link_libs ${ALL_LIBS})
+    list(REMOVE_ITEM link_libs "${target}")
+    target_link_libraries(${target} ${link_libs})
+    add_custom_target("${target}-format"
+        COMMAND clang-format -i -style=file ${code} ${headers}
+    )
+    add_dependencies(${target} "${target}-format")
+endfunction()
+```
+
+We first find all the `*.cpp` and `*.hpp` files and specify a static library with them. Then we specify the include directories, i.e. the place where other binaries that are linked to this one can find the header files. This is usually the parent directory of the library itself, so that we can include `src/state_machine/main.hpp` with `#include <state_machine/main.hpp>`. There are some exception, as we want to be able to use `#include <utils/concurrent/thread.hpp>`.
+
+Then we create a list called `link_libs` which contains all other libraries except the target (because we can't link a binary with itself). 
+
+Finally we specify a format target which runs clang-format for all the source files as a dependency of the library. This forces all source code to be formatted in place before compilation.
+
+### Building the executables
+
+Building the hyped executable is now a very simple task. We simply need to add the `run/main.cpp` file to the executable and then link all the libraries.
+
+```cmake
+set(target "hyped")
+add_executable(${target} ${CMAKE_SOURCE_DIR}/run/main.cpp)
+target_link_libraries(${target}
+    data
+    embrakes
+    navigation
+    propulsion
+    propulsion_can
+    sensors
+    state_machine
+    telemetry
+    utils
+    utils_concurrent
+    utils_io
+    utils_math
+)
+```
+
+The same goes for the testrunner. This is a bit more complicated because we need to find more than one source file and also do the formatting manually. 
+
+### Test and coverage targets
+
+Once we have built the binaries, we can specify some less straight forward targets. Firstly, there's the `test` target which runs the testrunner.
+
+```cmake
+add_custom_target(test
+    COMMAND cp -r ${HYPED_CONFIG_DIR} ${CMAKE_BINARY_DIR}/test/
+    COMMAND ${TEST_BINARY}
+    DEPENDS testrunner
+)
+```
+
+Then there is the coverage target which runs the tests and generates coverage which can then be inspected or even uploaded to Codecov. This essentially involves running a sequence of shell commands which generate the data and then convert it to a usable format:
+
+```cmake
+set(LLVM_COV_DIR "${CMAKE_CURRENT_BINARY_DIR}/coverage")
+set(LLVM_COV_RAW "${LLVM_COV_DIR}/hyped.profraw")
+set(LLVM_COV_DATA "${LLVM_COV_DIR}/hyped.profdata")
+set(LCOV_DATA "${LLVM_COV_DIR}/hyped.covdata")
+
+add_custom_target(coverage
+    COMMAND mkdir -p ${LLVM_COV_DIR}
+    COMMAND sh -c "LLVM_PROFILE_FILE=\"${LLVM_COV_RAW}\" ${TEST_BINARY}"
+    COMMAND llvm-profdata merge -sparse ${LLVM_COV_RAW} -o ${LLVM_COV_DATA}
+    COMMAND llvm-cov export -format=lcov -instr-profile=${LLVM_COV_DATA} ${TEST_BINARY} > ${LCOV_DATA}
+    COMMAND genhtml --quiet --output-directory ${LLVM_COV_DIR}/html ${LCOV_DATA}
+    DEPENDS testrunner
+)
+```
+
+The coverage report can be found under `build/test/coverage/html`. However, the information uploaded to Codecov is probably more interesting.
