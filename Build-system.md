@@ -1,3 +1,19 @@
+# Quick start
+
+To build the project, do the following:
+
+1. Create an empty directory `buid/` inside the repository folder.
+2. Enter `build/` and run `cmake ..`, this will configure the hyped project inside the empty folder. The options you can specify are
+    - `-DRELEASE=ON` (or `OFF`)
+    - `-DPEDANTIC=ON` (or `OFF`)
+    - `-DCOVERAGE=ON` (or `OFF`)
+3. Run `make -j4 <target>`. This will build the target using four CPU cores. The targets are:
+    - `hyped`: the main binary
+    - `testrunner`: the binary to run the tests
+    - `coverage`: creates a coverage report in `<build-dir>/test/coverage/html`; only if `-DCOVERAGE=ON` was set
+
+# More details
+
 ## Why not GNU Make?
 
 The build system was revamped in 2022. Here's what was wrong with the old setup:

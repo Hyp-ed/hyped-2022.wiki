@@ -72,3 +72,5 @@ to download all the libraries and verify that everything works. This will create
 
 Once you are done with this, you can [set up VSCode](https://github.com/hyp-d/hyped-2022/wiki/Setting-up-VSCode) and start editing.
 Stay HYPED!
+
+If you want to learn more about the build system and how it works, you should go to [Build system](https://github.com/hyp-ed/hyped-2022/wiki/Build-system).
