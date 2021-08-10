@@ -10,6 +10,7 @@ To build the project, do the following:
 3. Run `make -j4 <target>`. This will build the target using four CPU cores. The targets are:
     - `hyped`: the main binary
     - `testrunner`: the binary to run the tests
+    - `test`: builds `testrunner`, configures and runs it
     - `coverage`: creates a coverage report in `<build-dir>/test/coverage/html`; only if `-DCOVERAGE=ON` was set
 
 # More details
