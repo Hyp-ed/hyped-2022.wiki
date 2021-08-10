@@ -4,6 +4,18 @@ C++ let's you many things, but with great power comes great responsibility. Ther
 
 ## Things to avoid
 
+### Null values
+
+There are many ways to represent the absence of a value in C++:
+
+1. Pointers and `nullptr`
+2. Sentinel values, e.g. `0`, `-1` or `nullptr`
+3. `std::pair<bool, T>`
+
+However, none of these is ideal. Since C++17, the language supports optionals. These solve all the problems the above constructs have and are superiour in (almost) all cases. *Avoid all of the above and use `std::optional`!* 
+
+[Further reading](https://sodocumentation.net/cplusplus/topic/2423/std--optional).
+
 ### Raw pointers
 
 If you find yourself passing around raw pointers, e.g. `MyObject *objectPtr`, there is likely a better way of doing this. Raw pointers introduce many source of bugs related to the underlying memory as well as pointer arithmetic. Depending on what aspect of the pointer you require, there are different alternative:
@@ -114,4 +126,4 @@ MyClass *lookup(std::unordered_map<int, MyClass> &values, int key) {
 }
 ```
 
-This lookup may fail! In that case, we need a value to indicate that failure. Your first instinct should be to use `std::optional`. However, there are [problems](https://www.fluentcpp.com/2018/10/05/pros-cons-optional-references/) that come with optionals of reference types. Therefore, *this is a valid reason to use a pointer instead of a reference* until an alternative is provided by the C++ standard!
+This lookup may fail! In that case, we need a value to indicate said failure. Your first instinct should be to use optionals. However, there are [problems](https://www.fluentcpp.com/2018/10/05/pros-cons-optional-references/) that come with optionals of reference types. Therefore, *this is a valid reason to use a pointer instead of a reference* until an alternative is provided by the C++ standard!
