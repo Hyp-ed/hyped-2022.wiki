@@ -172,3 +172,16 @@ TEST_F(TransitionFunctionality, handlesPositiveVelocity)
 ```
 
 Of course, in most cases you will have to add and/or remove tests. However, since the way to do this will be different in each case, that part has been ommitted from this example.
+
+## Adding a state
+
+Of course, often the design changes will require more than simply adapting the transition conditions. Here's what you need to do in that case:
+
+1. Implement all the transition checks in `src/state_machine/transitions.*` as discussed above.
+2. Adapt the `data::State` enum. Note that adding an internal state may not require a new enum value.
+3. Go to `state.hpp` and use the `MAKE_STATE` macro to generate all the boilerplate code.
+4. Set the `instance_`, `enum_value_` and `string_representation_` fields in `state.cpp`.
+5. Implement the `checkTransition` method for your new state.
+6. Adapt existing `checkTransition` methods of preceding states (i.e. old states that transition into the new one).
+7. Update the documentation
+8. Update tests (this may require a lot of work if you've added something to the enum)
