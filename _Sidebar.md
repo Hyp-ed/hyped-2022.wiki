@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/Hyp-ed/hyped-2022/wiki)
 * [How to add and edit pages on the wiki](https://github.com/Hyp-ed/hyped-2022/wiki/How-to-add-and-edit-pages-on-the-wiki)
+* [Glossary](https://github.com/Hyp-ed/hyped-2022/wiki/Glossary)
 * Admin
   * [Our workflow](https://github.com/Hyp-ed/hyped-2022/wiki/Our-workflow)
   * [Using Slack](https://github.com/Hyp-ed/hyped-2022/wiki/Using-Slack)
