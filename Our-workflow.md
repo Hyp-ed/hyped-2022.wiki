@@ -1,37 +1,121 @@
-In past years, we tended to work in a very ad-hoc manner with little structure, and consequently the completion dates of tasks and projects by were difficult to foresee. To combat this, this year we'd like to introduce a workflow that gives the team a bit more organization, and make it easy to plan and monitor our progress through the year. We take inspiration from Agile workflows and try to adapt it to best suit the HYPED software team, described here.
-
-The whole point of this workflow is so that we are more responsive and capable of adapting to changing requirements. If the actuation system for the brakes suddenly change, we want to be able to accommodate this change as quickly as possible. This means we build our system incrementally in small steps, and are constantly prioritizing and redefining our work to be done. Whenever we build our system incrementally, we release a MVP version of the software as defined by our predetermined release cadence.
+In past years, it has been hard to track what kind of work is going on at which point in time.
+To address this, we have decided to integrate the team's workflow more with our primary tool: GitHub.
+However, before we can go into detail on this, we need to discuss the general workflow.
 
 ## How work is structured and defined
 
-One issue we've faced in the past, is making sure the tasks that compose our projects get defined clearly enough, and making sure we're speaking on the right abstraction level when talking with members from the other technical teams. Basically, oftentimes we'd give ourselves big and ambiguous projects, where the proper direction and steps to follow were not quite clear. Also, we would like to avoid talking about overly technical software details when talking with other technical teams and even other software members, as frequently this level of detail isn't quite required and a higher level of abstraction is warranted.
+Roughly speaking, work is structured into three tiers:
 
-To mitigate the issues described above, we've decided to adopt a three tiered structure to how we define our work:
+1. __Projects__
+2. __Tasks__
+3. __Subtasks__
 
-1. **Projects** (abstraction level of other tech heads/members)
-2. **Tasks** (abstraction level of other members within all of software)
-3. **Subtasks** (abstraction level of other members within respective software subteam)
+__Projects__ are broad high level goals that are ultimately defined by the requirements for the pod to be functional.
+For example, one ofthe project is _GUI_.
+While a project should be understood by the other tech heads, it doesn't have to be as implementation oriented.
+Some projects, like _Quality Assurance_, are not tied to a particular section of code, but rather on the entire code base in general. Generally speaking, projects should take one or two semesters.
 
-**Projects** are broad high level goals, that ultimately are what is required for the pod to be functional. An example project is *GUI for competition day*. Ultimately, the standard by which a project is defined by, is if it can be understood easily by the tech heads and members of other technical teams. If it is too technically involved and they would maybe have a bit of trouble following along, then it is most likely too specific to be a project. Projects are composed of tasks, the next level down.
+__Tasks__ are then the building blocks of a project.
+They define what, in more or less rough terms, needs to be done to meet the project requirements.
+Everyone on the Software team should be able to understand what every individual task aims to achieve.
+There are a wide variety of possible tasks, e.g. _Make sensors work with the Cruising state_, _Modernise code base_, ...
+Roughly speaking, finishing a tasks should be a matter of weeks, not months.
 
-**Tasks** are the next level down, and are defined as being on the abstraction level of other members within all of software. What this means is that everyone who is on the software team should not have difficulty with understanding the nature of the task, but members from other tech teams might not be quite sure. An example task, part of the example *GUI for competition day* above, would be *Research high level technical stack for GUI*. Other tech team members might not be quite sure what a "technical stack" is, but members on software should know roughly what is meant by "technical stack", the scope of this task, and what it should accomplish. Tasks are composed of subtasks, the next level down. As a very general rule of thumb, tasks should roughly be the scope of 1 or 2 weeks (very very rough rule, feel free to ).
-
-**Subtasks** are the smallest unit of work, and are defined as being on the abstraction level of other members within the respective software subteam. Subtasks are very specific and clearly defined, and likely only make full sense to people on your respective subteam. For example, "research data marshalling options between pod and backend" might not be so clear to other software subteams, but should make perfect sense to everyone on the telemetry subteam. As a very general rule of thumb, subtasks should roughly be the scope of a few days.
-
-All three levels are constantly subject to change, as over the year we will inevitably face changing requirements. Nothing is ever set in stone, and everything is extremely fluid and free to be moved around.
+__Subtasks__ are the smallest unit of work. They should consist of specific changes that need to be made. They don't need to be easily understandable to each member of the Software team, but all members working on the same project should know what is being referred to.
+A subtask should rarely take more than a week to complete.
 
 ## Who does what
 
-Like how work is structured, the software team is structured using three tiers.
+Similar to the work itself, the Software team is also structured into three tiers:
 
-1. **Tech heads**
-2. **Project managers**
-3. **Development team**
+1. __Head of Software__
+2. __Project Managers__
+3. __Developers__
 
-**Tech heads** are responsible for the overall software team direction and making sure the high level goals of the software team align with the other tech teams. Using our levels of work, this translates into defining the projects and also assisting project managers with defining tasks. Basically, tech heads are responsible for the "what" but not necessarily the "how".
+Let's do this the other way around:
 
-**Project managers** are responsible for tackling a few of these high level goals set out by the tech heads, and determining how these should be accomplished. This translates into project managers being totally responsible for 1 or more projects, and making sure these projects are progressing appropriately, and that the development members working on them are supported and know how to accomplish the project. They assist the tech heads with defining projects, but are primarily concerned with defining tasks and their relevant subtasks for the projects they are responsible for. In short, project managers, are responsible for the "hows" of the "whats".
+__Developers__ do what you would expect them to: they come up with solutions to specific problems within a project and implement them.
+This implies all the aspects that come with code changes, i.e. code reviews, documentation and testing.
 
-The **development team** is responsible for the actual implementation. This translates into implementing the subtasks in order to complete tasks, and eventually complete a project. They also help define tasks together with project managers.
+__Project Managers__ are highly encouraged to do everything that every other developer is doing as well.
+It is up to them to decide how much they want to be involved in the low level development process.
+On top of that, they are responsible to oversee the completion of one or more projects.
+This means that they are required to define tasks and subtasks, distribute them amongst the team members and aid in sovling problems that will inevitably arise.
+Project Managers should always be aware what every member is working on and give relevant updates to the Head of Software.
+While PMs may not write as much code themselves, they should be more involved in code reviews than other members as they are likely to be more aware of the bigger picture.
 
-There will of course be a lot of overlap between everyone's responsibilities, and what's explained above are loose guidelines instead of strict rules. Development team members will undoubtedly be involved with defining tasks and also projects, project managers will be working a lot on implementation, and tech heads will be dipping in wherever help is needed.
+The __Head of Software__ is mainly responsible for the overall direction the Software team is taking.
+This means they will define (and redefine) projects and assist the PMs in setting the tasks that need to be finished.
+They will also give input on which aspects of each project should be prioritised, if necessary.
+
+> Note for 2022: I'm going to try and be as involved as possible with the actual code that is being written.
+> Don't hesitate to contact me if you have any implementation-specific questions as this is what I'm truly interested in.
+
+## How we track our progress
+
+### Software meetings
+
+At least once a week, we will have meetings with the entire Software team.
+This will be the time for the Head of Software and the PMs to present their updates to the rest of the team.
+These updates should be kept relevant for the audience.
+Discussions are mainly to gather opinions and ideas from all the members as well as to point out problems that have been encountered.
+
+### GitHub Issues
+
+An issue can address anything that is potentially wrong with the code base.
+This can be anything from naming, over configuration to high level design issues.
+We encourage everyone to open an issue if they notice something noteworthy.
+However, there may be cases in which the Head of Software or the PMs decide that an issue is not relevant.
+In that case, they will leave a comment and close the issue.
+Reasons for that include:
+
+1. Duplication. To avoid this, please have a look at the issues that have been opened before.
+2. Non-issue. Sometimes members will consider things problematic that were designed that way for a specific reason. This is expected and should not stop members from mentioning such things in the first place. Opening issues and resolving them like this will give everyone more insight into our workflow.
+3. Solution. Once an issue has been fixed in the code base, it can be closed.
+
+### Pull requests
+
+A pull request should be aimed at solving a particular task or subtask.
+While we will not merge a PR containing only a partial solution, you should still open a PR from your branch into master as soon as possible.
+This achieves the following:
+
+1. You document your work for the rest of the team.
+2. You allow people to review and comment on your code. Don't worry that your code might not be up to par, because it won't be anyways. The sooner we start fixing it, the better.
+3. You can identify merge issues.
+4. You can reference GitHub issues and thereby indicate that they are being worked on.
+
+Within a PR, you can request reviews from specific people.
+Here you should always include one member from your project as well as the Head of Software.
+If you are actively waiting on a review and don't get a response within 24 hours, feel free to ping the relevant people on Slack.
+It may also be a good idea to post your PR in an affected project's channel.
+
+### Labels
+
+Both issues and PRs can be labelled.
+This allows users to filter by certain categories and also to determine the scope.
+
+We currrently have the following labels:
+
+- by affected code (more than one possible)
+  - `build-system`
+  - `configuration`
+  - `motor-controllers`
+  - `navigation`
+  - `sensors`
+  - `state-machine`
+  - `telemetry`
+- by type (more than one possible)
+  - `bug`
+  - `documentation`
+  - `feature`
+  - `testing`
+  - `research`
+  - `quality-assurance`
+- by difficulty (issues ony)
+  - `easy`
+  - `moderate`
+  - `hard`
+
+You can also mark PRs with `work-in-progress` if they are not ready to be merged yet but you don't want to convert them to a draft to keep the CI running and to identify merge conflicts.
+
+Don't worry too much about picking the right labels when creating a PR or an issue, the PMs and the Head of Software will take care of it.
