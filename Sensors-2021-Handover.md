@@ -165,7 +165,7 @@ Umm… it should work but since we have a new state of cruising. Need to make su
 
 ## IR Sensor
 
-[[/images/ir-sensor-diagram.png | height=200px]]
+[[/images/ir-sensor-diagram.png | height=400px]]
 
 This sensor is supposed to replace the wheel encoders.
 We couldn't find a wheel encoder to our spec and this was the alternative.
