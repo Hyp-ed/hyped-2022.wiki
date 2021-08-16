@@ -30,7 +30,7 @@
     * [Code Coverage](https://github.com/Hyp-ed/hyped-2022/wiki/Code-Coverage)
     * [Production Tests](https://github.com/Hyp-ed/hyped-2022/wiki/Production-Tests)
   * Sensors
-    * [2021 Handover](https://github.com/Hyp-ed/hyped-2022/wiki/Sensors-2021-Handover.md)
+    * [2021 Handover](https://github.com/Hyp-ed/hyped-2022/wiki/Sensors-2021-Handover)
     * [GpioManager: adding digital output devices](https://github.com/Hyp-ed/hyped-2022/wiki/GpioManager:-adding-digital-output-devices)
   * [State Machine](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine)
     * [High level design](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-High-Level)
