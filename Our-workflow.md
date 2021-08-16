@@ -53,14 +53,32 @@ They will also give input on which aspects of each project should be prioritised
 
 ## How we track our progress
 
-### Software meetings
+### Meetings
+
+Meetings are a great place to discuss problems and opinions with other members of the Software team.
+However, to allow us to focus on these aspects over pure information, we expect everyone to be prepared.
+This includes updating the slides and reading everyone else's updates beforehand.
+
+#### Technical Committee
+
+The Head of Software will attend Technical Committee meetings once a week to discuss the progress that is being made in the Tech team as a whole.
+Relevant updates will be given in the Software meetings.
+
+#### Software
 
 At least once a week, we will have meetings with the entire Software team.
 This will be the time for the Head of Software and the PMs to present their updates to the rest of the team.
 These updates should be kept relevant for the audience.
 Discussions are mainly to gather opinions and ideas from all the members as well as to point out problems that have been encountered.
 
-### GitHub Issues
+#### Project
+
+Every project should have meetings twice a week to define subtasks until the next meeting, discuss the work that has been done on the subtasks from the previous meeting and address problems that have arisen.
+
+
+### GitHub
+
+#### Issues
 
 An issue can address anything that is potentially wrong with the code base.
 This can be anything from naming, over configuration to high level design issues.
@@ -73,7 +91,7 @@ Reasons for that include:
 2. Non-issue. Sometimes members will consider things problematic that were designed that way for a specific reason. This is expected and should not stop members from mentioning such things in the first place. Opening issues and resolving them like this will give everyone more insight into our workflow.
 3. Solution. Once an issue has been fixed in the code base, it can be closed.
 
-### Pull requests
+#### Pull requests
 
 A pull request should be aimed at solving a particular task or subtask.
 While we will not merge a PR containing only a partial solution, you should still open a PR from your branch into master as soon as possible.
