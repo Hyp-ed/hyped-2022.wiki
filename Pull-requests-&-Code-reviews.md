@@ -60,9 +60,9 @@ For every PR, you should add the Head of Software, your PM and another Software 
 
 > 2022 Note: If I (Franz) don't review your code within 24 hours, don't hesitate to ping me on Slack!
 
-## Code Review
+# Code Review
 
-### Purpose
+## Purpose
 
 There are three main properties that code reviews aim to ensure for all changes that are being made:
 
@@ -70,7 +70,7 @@ There are three main properties that code reviews aim to ensure for all changes 
 2. Functionality (is this a reasonable solution for the problem?)
 3. Maintainability (will other HYPED members be able to read and understand the new code?)
   
-### How to review code?
+## How to review code?
 
 As a reviewer, here are the steps you should take before approving a PR:
 
@@ -105,6 +105,6 @@ As a reviewer, here are the steps you should take before approving a PR:
 
 Don't hesitate to point things out!
 
-### Done reviewing?
+## Done reviewing?
 
 If they don't respond to the requested changes, ping the author of the PR on Slack to let them know.
