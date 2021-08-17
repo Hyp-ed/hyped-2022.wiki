@@ -89,6 +89,8 @@ As a reviewer, here are the steps you should take before approving a PR:
      - too many? redundant? (e.g. `x += 2; // Increase x by two`)
      - too few?
    - Anything else that makes the code hard to read; clever code isn't always good!
+   - Are all includes required?
+   - Is the `using` keyword used? If so, is there any good reason for it?
 3. Programming errors
    - *If the reviewer can't verify the correctness of the code by themselves, it's bad code.*
    - Integration with other subsystems. Are any invariants violated?

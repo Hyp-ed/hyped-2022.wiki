@@ -4,6 +4,13 @@ C++ let's you many things, but with great power comes great responsibility. Ther
 
 ## Things to avoid
 
+### Includes
+
+Headers should only be imported where they are required!
+
+- Don't include any files you don't need.
+- Don't include files in the `.hpp` because they are required in the `.cpp`.
+
 ### Null values
 
 There are many ways to represent the absence of a value in C++:
@@ -127,3 +134,34 @@ MyClass *lookup(std::unordered_map<int, MyClass> &values, int key) {
 ```
 
 This lookup may fail! In that case, we need a value to indicate said failure. Your first instinct should be to use optionals. However, there are [problems](https://www.fluentcpp.com/2018/10/05/pros-cons-optional-references/) that come with optionals of reference types. Therefore, *this is a valid reason to use a pointer instead of a reference* until an alternative is provided by the C++ standard!
+
+### `using` and `using namespace`
+
+This should never be used unless you are aliasing a complicated type within a class.
+Otherwise you are hiding crucial information about the origin of functions and classes.
+
+Be careful with aliasing however, as complicated types may indicate shortcomings of the code.
+
+For example, this is fine:
+
+```cpp
+class Listener {
+ public:
+  using MessageHandler 
+    = std::function<void(const int64_t timestamp, const MessageHeader& header, const MessageBody& body)>
+
+  Listener(MessageHandler);
+
+ private:
+  MessageHandler messageHandler;
+};
+```
+
+But this is not:
+
+```cpp
+using data::Data;
+using data::StripeCounter;
+using hyped::utils::Logger;
+using utils::io::GPIO;
+```
