@@ -68,10 +68,10 @@ Note how we don't even need a destructor. This is because the `unique_ptr` deall
 class MyClass {
  public:
   class MySubClass {
-    const LargeObject& large_object_;
+    const LargeObject &large_object_;
 
    public:
-    MySubClass(const LargeObject& large_object) {
+    MySubClass(const LargeObject &large_object) {
         large_object_ = large_object;
     }
   };
@@ -148,12 +148,12 @@ For example, this is fine:
 class Listener {
  public:
   using MessageHandler 
-    = std::function<void(const int64_t timestamp, const MessageHeader& header, const MessageBody& body)>
+    = std::function<void(const int64_t timestamp, const MessageHeader &header, const MessageBody &body)>
 
   Listener(MessageHandler);
 
  private:
-  MessageHandler messageHandler;
+  MessageHandler message_handler_;
 };
 ```
 
