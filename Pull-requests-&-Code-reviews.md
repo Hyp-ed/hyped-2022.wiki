@@ -58,7 +58,7 @@ For example, you don't need to describe which parts of the code you changed beca
 
 For every PR, you should add the Head of Software, your PM and another Software team member as a reviewer.
 
-> 2022 Note: If I (Franz) don't review your code within 24 hours, don't hesitate to ping me on slack!
+> 2022 Note: If I (Franz) don't review your code within 24 hours, don't hesitate to ping me on Slack!
 
 ## Code Review
 
