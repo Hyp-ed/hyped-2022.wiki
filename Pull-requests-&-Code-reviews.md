@@ -1,65 +1,110 @@
-# Pull request
+# Pull requests
 
-This part explains how you should write your code and submit it in a PR.
+## Making a new branch
 
-## Feature branch
+Before you start working on a new feature, you should make sure you're working on a suitable branch. To achieve this, do the following:
 
-When you start working on a new feature (usually a [task](https://github.com/Hyp-ed/hyped-2020/wiki/Our-workflow#how-work-is-structured-and-defined) or set of [subtasks](https://github.com/Hyp-ed/hyped-2020/wiki/Our-workflow#how-work-is-structured-and-defined)), do the following:
-1. Checkout the most recent version of the `develop` branch
-2. Create your feature branch: `git checkout -b`[`<branch_name>`](#naming-your-feature-branch)
-3. Modify code, commit, and push your changes
-    - If multiple people work on the same feature, use `git pull --rebase` to avoid unnecessary merge commits that would result from normal `git pull`.
-4. Once ready, open a PR for your feature to be merged to `develop`
+1. Switch to the `master` branch. Make sure you don't have any uncommitted changes that may be in conflict.
+    ```
+    $ git checkout master
+    ```
+2. Pull the latest changes.
+    ```
+    $ git pull
+    ```
+3. Create your branch and switch to it. Please follow the naming guidelines below.
+   ```
+   $ git checkout -b <branch-name>
+   ```
 
-### Naming your feature branch
+When you have made and committed some changes, you can push them as follows:
+```
+$ git push --set-upstream origin <branch-name>
+```
 
-Think of a very short name (1-3 words) that describes the feature. This should give everyone a hint as to what the branch is about. Take your time coming up with a good name. Prepend this name with a module abbreviation as follows:
-* `mgt` - Management (Heads)
-* `stm` - State Machine
-* `nav` - Navigation
-* `tlm` - Telemetry
-* `lib` - Libraries
-* `mot` - Motor Control
-* `sns` - Sensors
-* `qa` - Quality Assurance
+Note that a simple `git push` will be sufficient the second time around.
 
-## Opening the PR
+If multiple people are working on the remote branch, you will need to run
+```
+$ git pull --rebase
+```
+before pushing.
 
-When opening your pull request, take your time giving it a descriptive name and a useful description. The description should provide any relevant context and background for the PR (this will usually include a ClickUp link) so it is clear what you are trying to achieve with your new code and the reviewer can check that you are actually achieving that. Make sure to keep the size of your PR down, as nobody wants to read through a super long PR. Ideally the *maximum* is somewhere around 500 lines (rule of thumb); use your best judgement.
 
-Once you open the PR, copy the link to it from your browser and go to slack to get everyone HYPED about your cool new feature and wanting to review it; a good place to ping is `#tech-soft-prs`. It is your responsibility to ensure that all the code you contribute is readable and maintainable. But since you have just wrote it, you are the only person in the universe unable to do that. Hence you need to ask someone else the review the code and make sure that your future self will be able to understand it (as well as anyone else on the team).
+## Naming branches
 
-# Code review
+Branch names have to meet three requirements. They should -
 
-The main purpose of a code review is to **make sure the code is readable and maintainable and it does what the specification says**. Until we have a testing framework up and running, you should also check for any bugs. Afterwards, you will need to check that the tests that come with the new code check all the most common edge cases. You can also suggest changes to implementation to improve performance or code quality.
+1. clearly indicate ownership, (e.g. a specific project)
+2. be brief, yet descriptive, and
+3. be consistent.
 
-## Who should review the code?
+To achieve this, you should stick to a very short name, using at most three words in general. Further, you should prefix the name with the project that is being contributed to:
 
-Anyone who did not work on it. Ideally, it would be someone who either worked on related things before or who will be using the new code. This is because this person already has good context so can more easily dig into and understand the new code. That said, at the very minimum, one needs to check that the code looks good enough so if they are asked to work on it in the future, it would be easy to pick it up. This can be done by anyone.
+- `mgt` - Management (Head of Software)
+- `mot` - Motors
+- `nav` - Navigation
+- `rnd` - Research & Development
+- `sns` - Sensors
+- `stm` - State Machine
+- `qa` - Quality Assurance
 
-Multiple people can review the same or different parts of a PR. Either the PR creator or reviewer(s) can ask for more (specific) people to review the PR or some part of it. To put it simply, **use common sense to achieve the [main purpose](#code-review)** above.
+## Opening a PR
 
-## What to look for when reviewing?
+When opening your pull request, make sure to give it a descriptive name and a useful description.
+The latter should either reference the related Issue or describe directly what the intended outcome of the changes is.
+*However, you should also avoid being to verbose.*
+For example, you don't need to describe which parts of the code you changed because that is obvious from looking at the changes.
 
-### Coding style
+For every PR, you should add the Head of Software, your PM and another Software team member as a reviewer.
 
-* Any inconsistencies with the [style guide](https://hyp-ed.github.io/styleguide/)
-* Difficult to understand variable (or other) names
-* Grammatical (English) mistakes
-* Lack of comments where the code is not (and can't be made) self-explanatory
-* Redundant comments (e.g. `x += 2;  // Increase x by two`)
-* Confusing formatting
-* Anything else that makes your life hard when trying to read and understand the code
+> 2022 Note: If I (Franz) don't review your code within 24 hours, don't hesitate to ping me on slack!
 
-### Programming errors
+## Code Review
 
-Check for common errors like:
-* Possible division by 0
-* Accessing arrays out of bounds
-* Conditionals that are always true or always false
-* Errors from copy-pasting similar portions of code
-We will soon hopefully  have automated tests checking these things. You will then need to check that any new tests check all the edge cases.
+### Purpose
 
-## Done reviewing?
+There are three main properties that code reviews aim to ensure for all changes that are being made:
 
-Ping the author of the PR on Slack to let them know you are done and they need to respond to your comments or merge their PR (if approved, usually not the first time around).
+1. Correctness (does the code do what its supposed to?)
+2. Functionality (is this a reasonable solution for the problem?)
+3. Maintainability (will other HYPED members be able to read and understand the new code?)
+  
+### How to review code?
+
+As a reviewer, here are the steps you should take before approving a PR:
+
+1. Make sure the code compiles and all tests pass. (This is done by CI, so it's straight forward.)
+2. Coding style
+   - variables
+     - Is it clear what every variable is used for?
+     - Are there any unused variables/parameters?
+     - Is every variables stylised correctly?
+     - Maybe some thing should be written into a variable for readability?
+   - types
+     - Is the `const` keyword being used enough?
+     - Is the `auto` keyword used sensibly?
+   - grammatical correctness
+   - comments
+     - too many? redundant? (e.g. `x += 2; // Increase x by two`)
+     - too few?
+   - Anything else that makes the code hard to read; clever code isn't always good!
+3. Programming errors
+   - *If the reviewer can't verify the correctness of the code by themselves, it's bad code.*
+   - Integration with other subsystems. Are any invariants violated?
+   - Are compile time guarantees being made use of enough?
+4. Testing
+   - Have a sufficient number of tests been written?
+   - If a bug was fixed, has a test been added to catch something similar in the future?
+   - Tests should never include the same logic as the code itself.
+5. Documentation
+   - Does it exist?
+   - Is it accessible?
+   - Is it correct?
+   - Judge on a case-by-case basis.
+
+Don't hesitate to point things out!
+
+### Done reviewing?
+
+If they don't respond to the requested changes, ping the author of the PR on Slack to let them know.
