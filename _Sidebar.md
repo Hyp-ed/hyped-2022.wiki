@@ -7,13 +7,19 @@
   * [Our workflow](https://github.com/Hyp-ed/hyped-2022/wiki/Our-workflow)
   * [Using Slack](https://github.com/Hyp-ed/hyped-2022/wiki/Using-Slack)
   * [PRs & Code reviews](https://github.com/Hyp-ed/hyped-2022/wiki/Pull-requests-&-Code-reviews)
+* Projects & Subsystems
+  * Sensors
+    * [2021 Handover](https://github.com/Hyp-ed/hyped-2022/wiki/Sensors-2021-Handover)
+    * [GpioManager: adding digital output devices](https://github.com/Hyp-ed/hyped-2022/wiki/GpioManager:-adding-digital-output-devices)
+  * [State Machine](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine)
+    * [Implementation details](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-Implementation-Details)
+    * [High level design](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-High-Level)
+    * [Working with the source code](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-Usage)
+  * Telemetry
+    * [Adding new data points](https://github.com/Hyp-ed/hyped-2022/wiki/Adding-new-data-points)
+    * [Reading list](https://github.com/Hyp-ed/hyped-2022/wiki/Reading-List-TLM)
+    * [Using Telemetry and Rockets](https://github.com/Hyp-ed/hyped-2022/wiki/Using-Telemetry-and-Rockets)
 * Technical Guides
-  * Contributing
-    * [C++ Style Guide](https://hyp-ed.github.io/styleguide/)
-    * [Getting started with C++](https://github.com/Hyp-ed/hyped-2022/wiki/CPP-Getting-Started)
-    * [Using git & GitHub](https://github.com/Hyp-ed/hyped-2022/wiki/Using-git-and-GitHub)
-    * [Setting up VSCode](https://github.com/Hyp-ed/hyped-2022/wiki/Setting-up-VSCode)
-    * [Modern C++](https://github.com/Hyp-ed/hyped-2022/wiki/Modern-CPP)
   * BeagleBone Black (BBB)
     * [Linux](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-BBB-on-Linux)
     * [Mac](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-BBB-on-Mac)
@@ -22,6 +28,15 @@
     * [Linux crosscompiler](https://github.com/Hyp-ed/hyped-2022/wiki/Linux-crosscompiler-for-the-BBB)
     * [HYPED OS for BBB](https://github.com/Hyp-ed/hyped-2022/wiki/HYPED-OS-for-beaglebone)
     * [BBB Hardware](https://github.com/Hyp-ed/hyped-2022/wiki/BeagleBone-Black-Hardware)
+  * Configuration
+    * [Using the new simulation config system](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-new-simulation-config-system)
+    * [Build system](https://github.com/Hyp-ed/hyped-2022/wiki/Build-system)
+  * Contributing
+    * [C++ Style Guide](https://hyp-ed.github.io/styleguide/)
+    * [Getting started with C++](https://github.com/Hyp-ed/hyped-2022/wiki/CPP-Getting-Started)
+    * [Using git & GitHub](https://github.com/Hyp-ed/hyped-2022/wiki/Using-git-and-GitHub)
+    * [Setting up VSCode](https://github.com/Hyp-ed/hyped-2022/wiki/Setting-up-VSCode)
+    * [Modern C++](https://github.com/Hyp-ed/hyped-2022/wiki/Modern-CPP)
   * Testing
     * [Set Up and Running Test Suite](https://github.com/Hyp-ed/hyped-2022/wiki/Set-Up-and-Running)
     * [Unit Testing](https://github.com/Hyp-ed/hyped-2022/wiki/Unit-Testing)
@@ -29,20 +44,6 @@
     * [Static Testing](https://github.com/Hyp-ed/hyped-2022/wiki/static-testing)
     * [Code Coverage](https://github.com/Hyp-ed/hyped-2022/wiki/Code-Coverage)
     * [Production Tests](https://github.com/Hyp-ed/hyped-2022/wiki/Production-Tests)
-  * Sensors
-    * [2021 Handover](https://github.com/Hyp-ed/hyped-2022/wiki/Sensors-2021-Handover)
-    * [GpioManager: adding digital output devices](https://github.com/Hyp-ed/hyped-2022/wiki/GpioManager:-adding-digital-output-devices)
-  * [State Machine](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine)
-    * [High level design](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-High-Level)
-    * [Implementation details](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-Implementation-Details)
-    * [Working with the source code](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-Usage)
-  * Telemetry
-    * [Reading list](https://github.com/Hyp-ed/hyped-2022/wiki/Reading-List-TLM)
-    * [Adding new data points](https://github.com/Hyp-ed/hyped-2022/wiki/Adding-new-data-points)
-    * [Using Telemetry and Rockets](https://github.com/Hyp-ed/hyped-2022/wiki/Using-Telemetry-and-Rockets)
-  * Configuration
-    * [Using the new simulation config system](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-new-simulation-config-system)
-    * [Build system](https://github.com/Hyp-ed/hyped-2022/wiki/Build-system)
   * [Travis Troubleshooting](https://github.com/Hyp-ed/hyped-2022/wiki/Travis-Troubleshooting)
   * [Install VM on Mac](https://github.com/Hyp-ed/hyped-2022/wiki/Install-VM-on-Mac)
   * [Reinstall MacOS Mojave](https://github.com/Hyp-ed/hyped-2022/wiki/Reinstall-MacOs-Mojave)
