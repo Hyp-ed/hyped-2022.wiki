@@ -19,6 +19,7 @@ Alphabetically sorted collection of terms and abbreviations used in the Software
 - __SNS__: _sensors_, subsystem and project
 - __SPI__: _serial peripheral interface_, hardware communication protocol used by Sensors
 - __SSH__: _secure shell_, cryptographic network protocol for operating services securely over an unsecure network; used to control computers (e.g. the BBB) remotely
+- __SSR__: emergency shut off switch controlled by GPIO pins to (de-)activate high power. (used [here](https://github.com/Hyp-ed/hyped-2022/blob/master/src/sensors/gpio_manager.cpp#L29-L44))
 - __STM__: _state machine_, subsystem and project
 - __TCP__: _transmission control protocol_, one of the main protocols used for point-to-point connection between computers
 - __TLM__: _telemetry_, subsystem and project
