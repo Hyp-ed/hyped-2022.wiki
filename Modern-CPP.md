@@ -1,6 +1,4 @@
-# Best practices in modern C++
-
-C++ let's you many things, but with great power comes great responsibility. There are plenty of language features that should not be avoided. If you feel like you have to use any of those, it's very likely that there is a bigger problem with your code.
+C++ let's you do many things - but with great power comes great responsibility. There are plenty of language features that should be avoided. If you feel like you have to use any of those, it's very likely that there is a bigger problem with your code.
 
 ## Things to avoid
 

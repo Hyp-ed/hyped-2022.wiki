@@ -1,8 +1,6 @@
-# How to work with the State Machine code
-
 Since STM does not have any hardware interfaces, it can be run without any prior steps. Therefore, we don't need to document how to use the code in that regard. However, code can be used in other ways. In particular, the behaviour needs to be modified and features need to be added to adjust to changing requirements.
 
-## Changing transition conditions
+# Changing transition conditions
 
 If you want to change a transition condition, you should follow these rough steps:
 
@@ -12,7 +10,7 @@ If you want to change a transition condition, you should follow these rough step
 4. Update the documentation
 5. Update tests
 
-### Example
+## Example
 
 Let's pretend we are not happy with the current way of checking whether the pod has stopped. Instead of completely relying on navigation and their velocity values, we want to add a user command that allows us to manually confirm that the pod has indeed stopped. Further, asumme that Telemetry have already done their part by implementing the GUI and adding a `stopped_command` field to the `data::Telemetry` section of the CDS. It is now up to us to incorporate this value into the transition logic.
 
@@ -173,7 +171,7 @@ TEST_F(TransitionFunctionality, handlesPositiveVelocity)
 
 Of course, in most cases you will have to add and/or remove tests. However, since the way to do this will be different in each case, that part has been ommitted from this example.
 
-## Adding a state
+# Adding a state
 
 Of course, often the design changes will require more than simply adapting the transition conditions. Here's what you need to do in that case:
 

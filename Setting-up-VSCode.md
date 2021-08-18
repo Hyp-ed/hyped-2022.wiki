@@ -2,7 +2,7 @@ Unlike purpose-built IDEs like CLion, Visual Studio Code is not specifically des
 
 We will give a short overview over the setup we recommend.
 
-## Opening a project
+# Opening a project
 
 There are two ways to open a project with VSCode.
 
@@ -15,7 +15,7 @@ There are two ways to open a project with VSCode.
 
 In the HYPED repositories we have a file called `hyped.code-workspace`. If you tell VSCode to open this, you will be able to make use of a few configurations we have set up to suit our project.
 
-## Installing Extensions
+# Installing Extensions
 
 Visual Studio Code has a wide variety of extensions. You can get anything from colour schemes, over keybindings emulating other editors to fully fledged IDE setups.
 

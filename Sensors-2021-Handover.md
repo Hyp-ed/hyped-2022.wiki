@@ -1,5 +1,3 @@
-# Sensors 2021 Handover
-
 This document was created by the Yeyao Liu (2020/21 Sensors PM) to capture the state of sensors for the next year.
 
 ## Overview

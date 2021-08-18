@@ -1,5 +1,3 @@
-# Telemetry Reading List
-
 Broadly speaking, projects under telemetry will concern themselves with networking (TCP, UDP), preparing data to be read and sent over a network, and GUI (graphical user interface) design.
 
 These resources should make you failiar with React, Java and C++, which are the main technologies used at the moment.

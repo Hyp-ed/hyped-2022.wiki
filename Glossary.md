@@ -1,5 +1,3 @@
-# Glossary
-
 Alphabetically sorted collection of terms and abbreviations used in the Software team. Please insert new entries in the appropriate place.
 
 - __ADC__: [_analog-to-digital converter_](https://en.wikipedia.org/wiki/Analog-to-digital_converter)

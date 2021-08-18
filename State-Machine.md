@@ -1,5 +1,3 @@
-# State Machine Documentation
-
 There are several sources of documentation available for the State Machine subsystem:
 
 1. For a high level overview that does not give any insight into the underlying source code, refer to [this article](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-High-Level).

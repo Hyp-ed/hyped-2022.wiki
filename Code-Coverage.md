@@ -4,9 +4,19 @@ Code coverage is a measurement of how comphrehensive your test suite is. It meas
 
 # How do I see it?
 
-*Online:* Visit this link: https://codecov.io/github/Hyp-ed/hyped-2020/. Code cov provides a cloud hosted coverage analysis; this is updated during the Travis CI PR execution. 
+*Online:* Visit this link: https://codecov.io/github/Hyp-ed/hyped-2022/. Code cov provides a cloud hosted coverage analysis; this is updated during the Travis CI PR execution. 
 
-*Locally:* Run make coverage, this will produce a html document in the `test/coverage/coverage_html` directory. Open this to see a similar report to that of Code Cov.
+*Locally:* 
+1. Create an empty build directory, e.g. by deleting `build` and recreating it.
+2. Enter it and configure CMake with the coverage flag:
+    ```
+    $ cmake -DCOVERAGE=ON ..
+    ```
+3. Now run `make coverage`.
+
+This will produce a html document in the `build/test/coverage/html` directory. Open this to see a similar report to that of Code Cov.
+
+For more information, read [Build system](https://github.com/Hyp-ed/hyped-2022/wiki/Build-system).
 
 # Installation
 

@@ -38,7 +38,6 @@
     * [Setting up VSCode](https://github.com/Hyp-ed/hyped-2022/wiki/Setting-up-VSCode)
     * [Modern C++](https://github.com/Hyp-ed/hyped-2022/wiki/Modern-CPP)
   * Testing
-    * [Set Up and Running Test Suite](https://github.com/Hyp-ed/hyped-2022/wiki/Set-Up-and-Running)
     * [Unit Testing](https://github.com/Hyp-ed/hyped-2022/wiki/Unit-Testing)
     * [Mocking](https://github.com/Hyp-ed/hyped-2022/wiki/Mocking)
     * [Static Testing](https://github.com/Hyp-ed/hyped-2022/wiki/static-testing)

@@ -1,8 +1,6 @@
-# Implementation details of the State Machine subsystem
-
 The HYPED code base consists of modules which are essentially threads that interact through shared memory, or practically speaking by modifying the *central data structure* (CDS) that is defined in `src/data/data.hpp`. One of those modules has the sole purpose of managing the high level state of the pod and thereby guide the decision making of all the components. This is what we call the state machine, because it is based on the mathematical concept of [finite-state machines (FSM)](https://en.wikipedia.org/wiki/Finite-state_machine).
 
-## Communication with other modules
+# Communication with other modules
 
 The state machine module does not have any hardware interfaces and therefore its only job is to read and write to the CDS. In particular, the state machine section in the CDS contains a field `current_state` of type `data::State`. This is an enum value which corresponds to the state the pod is currently in, we will refer to this as the *pod state*. *All other modules are required to take this value into account when making internal decisions.*
 
@@ -24,7 +22,7 @@ enum State {
 };
 ```
 
-## Representing state internally
+# Representing state internally
 
 On the other hand, the state machine module (STM) itself has a state. This *internal state* is reflected by the `current_state_` member of the `state_machine::Main` class. As opposed to `data::StateMachine::current_state`, this field does not simply contain a numerical value representing a state, but it actually represents specific functionality. All the internal state objects follow the same interface, as can be found in `state.hpp`.
 
@@ -79,7 +77,7 @@ You are not required to understand how this works in detail, all you need to kno
 MAKE_STATE(Idle)
 ```
 
-## Making decisions
+# Making decisions
 
 Thereby, we can focus on the crucial aspects of each state which is the `checkTransition` method. This is where decisions about the pod's behavoiur are being made. In particular, we check all the possible transition conditions and return a new state if any of them are met. These methods are implemented in `state.cpp`, for each state individually.
 
@@ -107,7 +105,7 @@ State *Idle::checkTransition(Logger &log)
 }
 ```
 
-## Checking transition conditions
+# Checking transition conditions
 
 Since there is a great overlap between the different transitions, for example consider the emergency checks, it makes sense to handle the concrete logic elsewhere. This is why we have a collection of (for all intents and purposes) pure boolean functions in `transitions.cpp`. Another significant advantage of doing this is that we are able to verify this logic easily through unit tests because no side effects occur and no state has to be taken into account.
 
