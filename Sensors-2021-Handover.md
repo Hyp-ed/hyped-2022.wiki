@@ -1,4 +1,4 @@
-This document was created by the Yeyao Liu (2020/21 Sensors PM) to capture the state of sensors for the next year.
+_This document was created by Yeyao Liu (2020/21 Sensors PM) to capture the state of Sensors for the next year._
 
 ## Overview
 
