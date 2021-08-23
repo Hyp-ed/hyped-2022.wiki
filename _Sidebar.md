@@ -16,6 +16,7 @@
     * [High level design](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-High-Level)
     * [Working with the source code](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-Usage)
   * Telemetry
+    * [2021 Handover](https://github.com/Hyp-ed/hyped-2022/wiki/Telemetry-2021-Handover)
     * [Adding new data points](https://github.com/Hyp-ed/hyped-2022/wiki/Adding-new-data-points)
     * [Reading list](https://github.com/Hyp-ed/hyped-2022/wiki/Reading-List-TLM)
     * [Using Telemetry and Rockets](https://github.com/Hyp-ed/hyped-2022/wiki/Using-Telemetry-and-Rockets)
