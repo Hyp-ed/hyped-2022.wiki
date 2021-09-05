@@ -110,3 +110,7 @@ Don't hesitate to point things out!
 ## Done reviewing?
 
 If they don't respond to the requested changes, ping the author of the PR on Slack to let them know.
+
+## Further reading
+
+- [Palantir: Code Review Best Practices](https://blog.palantir.com/code-review-best-practices-19e02780015f)
