@@ -9,7 +9,7 @@
   * [PRs & Code reviews](https://github.com/Hyp-ed/hyped-2022/wiki/Pull-requests-&-Code-reviews)
 * Projects & Subsystems
   * Motor Controls
-    * [Reading list](https://github.com/Hyp-ed/hyped-2022/wiki/Motors-Reading-List.md)
+    * [Reading list](https://github.com/Hyp-ed/hyped-2022/wiki/Motors-Reading-List)
   * Sensors
     * [2021 Handover](https://github.com/Hyp-ed/hyped-2022/wiki/Sensors-2021-Handover)
     * [GpioManager: adding digital output devices](https://github.com/Hyp-ed/hyped-2022/wiki/GpioManager:-adding-digital-output-devices)
