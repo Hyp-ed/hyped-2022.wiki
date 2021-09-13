@@ -21,7 +21,7 @@ Step 2 is to add it to the function signatures in `transitions.hpp` and `transit
 ```cpp
 // src/state_machine/transitions.hpp
 
-bool checkPodStopped(utils::Logger &log, data::Navigation &nav_data);
+bool checkPodStopped(utils::Logger &log, const data::Navigation &nav_data);
 ```
 
 to 
