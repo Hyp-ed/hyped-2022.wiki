@@ -70,7 +70,7 @@ struct <TestFixtureName> : public ::testing::Test {
 };
 
 // Tests which belong to a test fixture are labeled TEST_F
-TEST_F(<TestFixtureName>, < UniqueUnitTestName >)
+TEST_F(<TestFixtureName>, <UniqueUnitTestName>)
 {
   // Any assertions or further setting up needed go here
   ASSERT_EQ(<argument1>, <argument2>);
@@ -84,16 +84,16 @@ TEST_F(<TestFixtureName>, < UniqueUnitTestName >)
  * state in hyped::data::State
  */
 
-  struct stateMachineTest : public ::testing::Test {
+  struct StateMachineTest : public ::testing::Test {
     protected:
-      hyped::utils::Logger _log;
-      hyped::data::StateMachine _sm;
-      Data *_d;
+      utils::Logger log_;
+      data::StateMachine state_machine_;
+      data::Data *data_;
 
       // Run before each test
       void SetUp() {
-        _d = &Data::getInstance();
-        _sm = _d->getStateMachineData();
+        data_ = &Data::getInstance();
+        state_machine_ = _d->getStateMachineData();
       }
       void TearDown() {}
   };
@@ -101,21 +101,21 @@ TEST_F(<TestFixtureName>, < UniqueUnitTestName >)
   // Define tests
   // Test when we set our state to a valid state,
   // it reflects in the data instance
-  TEST_F(stateMachineTest, state_machine_set_to_normal) {
-    _sm.current_state = hyped::data::State::kAccelerating;
-    _d->setStateMachineData(_sm);
+  TEST_F(StateMachineTest, SetToNormal) {
+    state_machine_.current_state = data::State::kAccelerating;
+    data_->setStateMachineData(_sm);
     ASSERT_EQ(_d->getStateMachineData().current_state,
-              hyped::data::State::kAccelerating);
+              data::State::kAccelerating);
   }
 
   // Test when we set our state to an invalid state, it fails
   // the pod 
-  TEST_F(stateMachineTest, state_machine_set_to_incorrect) {
-    _sm.current_state = hyped::data::State::InvalidState;
-    _d->setStateMachineData(_sm);
-    ASSERT_EQ(_d->getStateMachineData().current_state,
-              hyped::data::State::CriticalFailure);
+  TEST_F(StateMachineTest, SetToIncorrect) {
+    state_machine_.current_state = data::State::InvalidState;
+    data_->setStateMachineData(_sm);
+    ASSERT_EQ(data_->getStateMachineData().current_state,
+              data::State::CriticalFailure);
   }
 ```
 
-Unit testing is great for small functions, however it does not work very well on highly coupled code (where your function depends on lots of functions); as a failure may not be attributed to your code, it may result from a failure elsewhere. To solve this we use [mocking](https://github.com/Hyp-ed/hyped-2020/wiki/Mocking). 
+Unit testing is great for small functions, however, it does not work very well on highly coupled code (where your function depends on lots of functions); as a failure may not be attributed to your code, it may result from a failure elsewhere. To solve this we use [mocking](https://github.com/Hyp-ed/hyped-2020/wiki/Mocking). 
