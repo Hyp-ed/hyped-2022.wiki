@@ -15,7 +15,7 @@ The problems to solve in 2022 include the following:
 2. Check other subsystems and enforce correct behavour.
 3. Split up transitions that have multiple conditions into several steps.
 
-# Subsystem
+# Sub-system
 
 There are several sources of documentation available for the State Machine subsystem:
 
