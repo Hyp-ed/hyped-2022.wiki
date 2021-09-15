@@ -1,5 +1,7 @@
 # Project
 
+## Overview
+
 The State Machine project aims to ensure that the internal logic of the pod is correct. This includes:
 
 1. Maintaining the State Machine submodule such that it is
@@ -14,6 +16,10 @@ The problems to solve in 2022 include the following:
 1. Check with other teams to get detailed expected behaviour during each of the stages of the run.
 2. Check other subsystems and enforce correct behavour.
 3. Split up transitions that have multiple conditions into several steps.
+
+## Code owned
+
+1. State Machine module
 
 # Sub-system
 
