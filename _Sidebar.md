@@ -19,6 +19,7 @@
   * [State Machine](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine)
     * [Implementation details](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-Implementation-Details)
     * [High level design](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-High-Level)
+    * [Reading List](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-Reading-List)
     * [Working with the source code](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-Usage)
   * Telemetry
     * [2021 Handover](https://github.com/Hyp-ed/hyped-2022/wiki/Telemetry-2021-Handover)
