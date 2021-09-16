@@ -14,7 +14,7 @@
     - [Commiting basic changes](https://github.com/Hyp-ed/hyped-2022/wiki/Using-git-and-GitHub#41-commiting-basic-changes)
     - [Branches & PRs](https://github.com/Hyp-ed/hyped-2022/wiki/Using-git-and-GitHub#42-branches--prs)
 
-## 1. Introduction
+# 1 Introduction
 
 In this article we will go through everything you need to know to contribute to the HYPED code base using git and GitHub. While this is fundamentally aimed at complete beginners, you may still find some of the information presented useful.
 
