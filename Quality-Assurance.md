@@ -22,7 +22,7 @@ To ensure the quality of our code, the QA team has the following means:
     - Correctness: Do all projects/sub-teams have the same idea? Maybe the hardware people are expecting different behaviour?
     - Maintainability: Are different projects trying to do the same thing? Maybe this should be handled centrally.
     - Efficiency: Is it feasible on paper? Some rough calculations may be helpful here.
-3. Testing and benchmarking: either automatically or manually. This does not replace unit testing, but it may be required in certain cases.
+3. Continuous Integration (CI): We can run checks on every commit to verify that everything works correctly.
 4. Researching large modificaitons: Would a certain systematic changes improve the code? If so, how long would it take to implement? What are the drawbacks?
 
 > *Fundamentally, it is the Quality Assurance Project's job to put the finger where it hurts.*
