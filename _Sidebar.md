@@ -13,6 +13,7 @@
   * [Navigation](https://github.com/Hyp-ed/hyped-2022/wiki/Navigation)
     * [Reading List](https://github.com/Hyp-ed/hyped-2022/wiki/Navigation-Reading-List)
   * [Quality Assurance](https://github.com/Hyp-ed/hyped-2022/wiki/Quality-Assurance)
+    * [Reading List](https://github.com/Hyp-ed/hyped-2022/wiki/Quality-Assurance-Reading-List)
     * [Research Questions](https://github.com/Hyp-ed/hyped-2022/wiki/Quality-Assurance-Research-Questions)
   * Sensors
     * [2021 Handover](https://github.com/Hyp-ed/hyped-2022/wiki/Sensors-2021-Handover)
@@ -25,7 +26,7 @@
   * Telemetry
     * [2021 Handover](https://github.com/Hyp-ed/hyped-2022/wiki/Telemetry-2021-Handover)
     * [Adding new data points](https://github.com/Hyp-ed/hyped-2022/wiki/Adding-new-data-points)
-    * [Reading list](https://github.com/Hyp-ed/hyped-2022/wiki/Telemetry-Reading-List)
+    * [Reading List](https://github.com/Hyp-ed/hyped-2022/wiki/Telemetry-Reading-List)
     * [Using Telemetry and Rockets](https://github.com/Hyp-ed/hyped-2022/wiki/Using-Telemetry-and-Rockets)
 * Technical Guides
   * BeagleBone Black (BBB)
