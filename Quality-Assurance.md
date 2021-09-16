@@ -25,7 +25,7 @@ To ensure the quality of our code, the QA team has the following means:
 3. Testing and benchmarking: either automatically or manually. This does not replace unit testing, but it may be required in certain cases.
 4. Researching large modificaitons: Would a certain systematic changes improve the code? If so, how long would it take to implement? What are the drawbacks?
 
-*Fundamentally, it is the Quality Assurance Project's job to put the finger where it hurts.*
+> *Fundamentally, it is the Quality Assurance Project's job to put the finger where it hurts.*
 
 Here are two fundamental rules that every contribution should follow:
 
