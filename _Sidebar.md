@@ -10,7 +10,7 @@
 * Projects & Subsystems
   * [Motor Controllerss](https://github.com/Hyp-ed/hyped-2022/wiki/Motor-Controllers)
     * [Reading list](https://github.com/Hyp-ed/hyped-2022/wiki/Motors-Reading-List)
-    * [Useful Links](https://github.com/Hyp-ed/hyped-2022/wiki/Motors-Controllers-Useful-Links)
+    * [Useful Links](https://github.com/Hyp-ed/hyped-2022/wiki/Motor-Controllers-Useful-Links)
   * [Navigation](https://github.com/Hyp-ed/hyped-2022/wiki/Navigation)
     * [Reading List](https://github.com/Hyp-ed/hyped-2022/wiki/Navigation-Reading-List)
   * [Quality Assurance](https://github.com/Hyp-ed/hyped-2022/wiki/Quality-Assurance)
