@@ -33,14 +33,14 @@
   * BeagleBone Black (BBB)
     * [BBB Hardware](https://github.com/Hyp-ed/hyped-2022/wiki/BeagleBone-Black-Hardware)
     * [HYPED OS for BBB](https://github.com/Hyp-ed/hyped-2022/wiki/HYPED-OS-for-beaglebone)
-    * [Mac](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-BBB-on-Mac)
-    * [Mac crosscompiler](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-Mac-crosscompiler-for-the-BBB)
     * [Linux](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-BBB-on-Linux)
     * [Linux crosscompiler](https://github.com/Hyp-ed/hyped-2022/wiki/Linux-crosscompiler-for-the-BBB)
+    * [Mac](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-BBB-on-Mac)
+    * [Mac crosscompiler](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-Mac-crosscompiler-for-the-BBB)
     * [Windows](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-BBB-on-Windows)
   * Configuration
     * [Build system](https://github.com/Hyp-ed/hyped-2022/wiki/Build-system)
-    * [Using the new simulation config system](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-new-simulation-config-system)
+    * [Using the simulation config system](https://github.com/Hyp-ed/hyped-2022/wiki/Using-the-new-simulation-config-system)
   * Contributing
     * [C++ Style Guide](https://hyp-ed.github.io/styleguide/)
     * [Getting started with C++](https://github.com/Hyp-ed/hyped-2022/wiki/CPP-Getting-Started)
