@@ -8,7 +8,7 @@
   * [PRs & Code reviews](https://github.com/Hyp-ed/hyped-2022/wiki/Pull-requests-&-Code-reviews)
   * [Using Slack](https://github.com/Hyp-ed/hyped-2022/wiki/Using-Slack)
 * Projects & Subsystems
-  * [Motor Controllerss](https://github.com/Hyp-ed/hyped-2022/wiki/Motor-Controllers)
+  * [Motor Controllers](https://github.com/Hyp-ed/hyped-2022/wiki/Motor-Controllers)
     * [Reading list](https://github.com/Hyp-ed/hyped-2022/wiki/Motors-Reading-List)
     * [Useful Links](https://github.com/Hyp-ed/hyped-2022/wiki/Motor-Controllers-Useful-Links)
   * [Navigation](https://github.com/Hyp-ed/hyped-2022/wiki/Navigation)
