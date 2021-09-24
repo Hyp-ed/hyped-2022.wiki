@@ -120,11 +120,7 @@ To work with the Software Team, you don't only need git, but also GitHub.
     ```
     Make sure you are using the same email adress as on your GitHub account.
 
-3. (Optional) To avoid having to enter your GitHub password every time you push to a remote repository, you may want to run the following command:
-
-    ```
-    $ git config --global credential.helper store
-    ```
+3. We strongly recommend that you use SSH to connect to GitHub. This is strictly speaking not required because GitHub allows you to authenticate by other means, but it's more transparent and easier to reproduce. Follow [this guide](https://docs.github.com/en/authentication/connecting-to-github-with-ssh) to set up SSH on your machine and your GitHub account.
 
 # 3 Usage
 
@@ -177,10 +173,10 @@ More information can be found [here](https://github.com/erlang/otp/wiki/writing-
 1. Go to GitHub, "Your Repositories and click "New"
 2. Fill out the form and click "Create Repository".
 3. Go to your repository and click the green "Code" button in the top right corner. Copy the link. Make sure you've selected HTTPS.
-4. Launch your terminal and decide where you want to clone your repository. Use `cd` to change your working directory accordingly.
+4. Launch your terminal (on Windows this should be WSL) and decide where you want to clone your repository. Use `cd` to change your working directory accordingly.
 5. Run the following command: `$ git clone <link_to_repo>`. The output should look something like this: 
     ```
-    $ git clone https://github.com/miltfra/hyped-git-exercise
+    $ git clone git@github.com:MiltFra/hyped-git-exercise.git
     Cloning into 'hyped-git-exercise'...
     remote: Enumerating objects: 3, done.
     remote: Counting objects: 100% (3/3), done.
@@ -336,11 +332,11 @@ In this example, you will be learning how to create a new branch, how to switch 
     Branch 'sns-fake_imu' set up to track remote branch 'sns-fake_imu' from 'origin'.
     ```
 
-6. Now, you will need to let everyone else now that you would like to include your changes in the main software by opening a PR. To do this, go to your repository, select the "Pull requests" tab, press the green "New" button and select your branch in the right drop down menu that says "compare". Now you can select "Create pull request".
+6. Now, you will need to let everyone else know that you would like to include your changes in the main software by opening a PR. To do this, go to your repository, select the "Pull requests" tab, press the green "New" button and select your branch in the right drop down menu that says "compare". Now you can select "Create pull request".
 
 7. You should now give a short but descriptive title of what your changes are aiming to achieve and elaborate further in the section below. In particular, you should list all the individual changes you have made and why they are necessary. When you are done, create the PR by pressing the button in the bottom right corner.
 
-8. If you were working on the main HYPED repository, several checks whould now run and you would not be able to merge your code without at least two approvals. Since you are on your own repository however, you can go to the bottom of the page and select "Merge pull request" and delete the branch when you are done.
+8. If you were working on the main HYPED repository, several checks would now run and you would not be able to merge your code without at least two approvals. Since you are on your own repository however, you can go to the bottom of the page and select "Merge pull request" and delete the branch when you are done.
 
 9. Go back to the main page of your repository, make sure you have selected the master branch in the top left corner, and observe that the changes you made on your new branch are now incorporated into the main code base.
 
