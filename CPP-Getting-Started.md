@@ -70,7 +70,7 @@ $ make -j4 test
 
 to download all the libraries and verify that everything works. This will create a binary called `testrunner` and run it. It may take a while to compile the HYPED code and obtain all the required libraries, though.
 
-Once you are done with this, you can [set up VSCode](https://github.com/hyp-d/hyped-2022/wiki/Setting-up-VSCode) and start editing.
+Once you are done with this, you can [set up VSCode](https://github.com/hyp-ed/hyped-2022/wiki/Setting-up-VSCode) and start editing.
 Stay HYPED!
 
 If you want to learn more about the build system and how it works, you should go to [Build system](https://github.com/hyp-ed/hyped-2022/wiki/Build-system).
