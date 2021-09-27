@@ -15,7 +15,7 @@ We recommend that you use [Visual Studio Code](https://code.visualstudio.com/) f
 The installation on Linux depends on your distribution. For Debian based distros like Ubuntu as well as the WSL, the following command should do the trick:
 
 ```
-$ sudo apt install llvm cmake build-essential
+$ sudo apt install llvm clang cmake build-essential
 ```
 
 Similar commands exist for other package managers, e.g. `sudo pacman -Syu llvm cmake base-devel` on Arch based distributions.
