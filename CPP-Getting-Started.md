@@ -12,9 +12,11 @@ We recommend that you use [Visual Studio Code](https://code.visualstudio.com/) f
 
 ### Linux & WSL
 
-The installation on Linux depends on your distribution. For Debian based distros like Ubuntu as well as the WSL, the following command should do the trick:
+The installation on Linux depends on your distribution. For Debian based distros like Ubuntu as well as the WSL, the following commands should do the trick:
 
 ```
+$ sudo apt update
+$ sudo apt upgrade
 $ sudo apt install llvm clang cmake build-essential
 ```
 
