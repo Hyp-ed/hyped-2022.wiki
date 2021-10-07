@@ -17,7 +17,7 @@ The installation on Linux depends on your distribution. For Debian based distros
 ```
 $ sudo apt update
 $ sudo apt upgrade
-$ sudo apt install llvm clang cmake build-essential
+$ sudo apt install llvm clang clang-format cmake build-essential
 ```
 
 Similar commands exist for other package managers, e.g. `sudo pacman -Syu llvm cmake base-devel` on Arch based distributions.
