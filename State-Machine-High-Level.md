@@ -28,7 +28,7 @@ Let’s consider the nominal behaviour of the pod. After the start of the progra
 
 ## Calibrating
 
-Only three modules are currently known to do any work in the Calibrating (kCalibrating) state: Embrakes, Navigation and Motors. These three modules have time to calibrate. The other modules do not require any calibration and thus don’t have anything to do while the pod remains in this state. However, they are required to indicate that they are ready for the run.. This can, in fact, already be done in Idle as any module that is in is ready for the run has to be initialised. Once all the modules signal that calibration has been completed, the pod transitions into the Ready state.
+Only three modules are currently known to do any work in the Calibrating (kCalibrating) state: Brakes, Navigation and Motors. These three modules have time to calibrate. The other modules do not require any calibration and thus don’t have anything to do while the pod remains in this state. However, they are required to indicate that they are ready for the run.. This can, in fact, already be done in Idle as any module that is in is ready for the run has to be initialised. Once all the modules signal that calibration has been completed, the pod transitions into the Ready state.
 
 ## Ready
 
