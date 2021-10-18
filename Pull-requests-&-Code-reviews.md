@@ -48,6 +48,7 @@ To achieve this, you should stick to a very short name, using at most three word
 - `sns` - Sensors
 - `stm` - State Machine
 - `qa` - Quality Assurance
+- `tel` - Telemetry
 
 ## Opening a PR
 
