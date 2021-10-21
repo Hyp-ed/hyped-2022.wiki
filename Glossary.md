@@ -15,6 +15,7 @@ Alphabetically sorted collection of terms and abbreviations used in the Software
 - __M900__: _Ubiquiti Networks M900 Wireless Access Point_, type of rocket we use
 - __MGT__: _management_, used to mark commit messages for example
 - __NAV__: _navigation_, subsystem and project
+- __Nucleo board__: cf. STN board below
 - __R&D__: _research and development_, project
 - __rocket__: industrial wireless access point used to connect pod and base station, see cf. M900
 - __SNS__: _sensors_, subsystem and project
@@ -23,6 +24,7 @@ Alphabetically sorted collection of terms and abbreviations used in the Software
 - __SLIM__: _Single-sided LIM_
 - __SSR__: emergency shut off switch controlled by GPIO pins to (de-)activate high power. (used [here](https://github.com/Hyp-ed/hyped-2022/blob/master/src/sensors/gpio_manager.cpp#L29-L44))
 - __STM__: _state machine_, subsystem and project
+- __STN (board)__: _STM32F207 Nucleo-144 board_ containing the STM32F207ZGT6 micro controller; used for the Motor Controllers project where it is supposed to fake data like it's coming from Hall Effect sensors
 - __TCP__: _transmission control protocol_, one of the main protocols used for point-to-point connection between computers
 - __TLM__: _telemetry_, subsystem and project
 - __QA__: _quality assurance_, project
