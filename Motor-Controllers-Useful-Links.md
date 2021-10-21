@@ -1,2 +1,3 @@
 - [Manual & Datasheet](https://www.emdrive-mobility.com/portfolio/emdrive-500/)
 - [Propulsion: Controllers Project](https://drive.google.com/file/d/1moa9Pc1a7t_u34f_OLPZdiUCHyo_bBkl/view)
+- [stlink](https://github.com/stlink-org/stlink/blob/develop/doc/devices_boards.md) - used for programming the STN board
