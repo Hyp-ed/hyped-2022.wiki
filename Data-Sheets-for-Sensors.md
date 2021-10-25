@@ -1,19 +1,16 @@
 The sensors currently in use on the pod are:
 
-1. 4 IMU’s  “Inertial measurement units” (ICM-20948)  are used to provide acceleration readings for the pod. These sensors can provide an output on either I2C or SPI, we use SPI. Note that these sensors have a 3 axis accelerometer, compass and gyroscope. We only use the accelerometer function.
+1. 4 IMU’s  “Inertial measurement units” (ICM-20948)  are used to provide acceleration readings for the pod. These sensors can provide an output on either I2C or SPI, we use SPI. Note that these sensors have a 3 axis accelerometer, compass and gyroscope. We only use the accelerometer function. Implemented in [imu.cpp](https://github.com/Hyp-ed/hyped-2022/blob/master/src/sensors/imu.cpp).  
    [Datasheet](https://3cfeqx1hf82y3xcoull08ihx-wpengine.netdna-ssl.com/wp-content/uploads/2021/07/DS-000189-ICM-20948-v1.4.pdf)
-   Implemented in [imu.cpp](https://github.com/Hyp-ed/hyped-2022/blob/master/src/sensors/imu.cpp)
 
-2. Temperature is measured through a LM35 Temperature sensor which provides an analogue output. It can operate in a temperature range of -55 to 150 deg C.
+2. Temperature is measured through a LM35 Temperature sensor which provides an analogue output. It can operate in a temperature range of -55 to 150 deg C. Implemented in [temperature.cpp](https://github.com/Hyp-ed/hyped-2022/blob/master/src/sensors/temperature.cpp).  
    [Datasheet](https://www.ti.com/lit/ds/symlink/lm35.pdf) 
-   Implemented in [temperature.cpp](https://github.com/Hyp-ed/hyped-2022/blob/master/src/sensors/temperature.cpp)
 
-3. Keyence LR-W500 is an optical sensor that reads “stripes” on the wall of the tunnel ( and each stripe is a certain distance away so we can calculate the distance traveled based on how many stripes we passed.
+3. Keyence LR-W500 is an optical sensor that reads “stripes” on the wall of the tunnel ( and each stripe is a certain distance away so we can calculate the distance traveled based on how many stripes we passed. Implemented in [gpio_counter.cpp](https://github.com/Hyp-ed/hyped-2022/blob/master/src/sensors/gpio_counter.cpp).  
     As this is a simple GPIO digital sensor, it only outputs a signal if a "stripe" is detected.
-    Implemented in [gpio_counter.cpp](https://github.com/Hyp-ed/hyped-2022/blob/master/src/sensors/gpio_counter.cpp)
 
 4. Brake Engagement Sensors are implemented for both the friction and magnetic brakes using 2 push buttons which are mechanically pressed.
-   Simple digital output implemented in [Stepper.cpp](https://github.com/Hyp-ed/hyped-2022/blob/master/src/brakes/stepper.cpp)
+   Simple digital output implemented in [Stepper.cpp](https://github.com/Hyp-ed/hyped-2022/blob/master/src/brakes/stepper.cpp).  
 
 Sensors that need to be implemented (or aren't distinctly labelled):
 
