@@ -17,13 +17,13 @@ Sensors that need to be implemented (or aren't distinctly labelled):
 1. MS5607 pressure sensor which is used to measure ambient pressure within the electronics box. 
    [Datasheet](https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5607-02BA03&DocType=Data+Sheet&DocLang=English) 
 
-2. Gems Sensors 3100 pressure sensor for brakes measures the pressure at the pneumatic actuators. The main purpose of monitoring the pressure at actuators is to check for any leakage in the pneumatic system. Normally, the actuators’ pressure is supposed to stay nominal, but in case of a leak, the pressure drops, and consequently, the pod run is forced to abort. 
+2. Gems Sensors 3100 pressure sensor for brakes measures the pressure at the pneumatic actuators. The main purpose of monitoring the pressure at actuators is to check for any leakage in the pneumatic system. Normally, the actuators’ pressure is supposed to stay nominal, but in case of a leak, the pressure drops, and consequently, the pod run is forced to abort.  
    [Datasheet](https://www.gemssensors.co.uk/~/media/files/resources/na_english/instructionbulletins/instructions_223408.ashx)
 
-3. FlexiForce A201, using a force sensitive resistor implemented in the lateral suspension framework it can be determined when the Pod has gone through some lateral displacement as the springs of lateral suspension will be compressed in this process. 
+3. FlexiForce A201, using a force sensitive resistor implemented in the lateral suspension framework it can be determined when the Pod has gone through some lateral displacement as the springs of lateral suspension will be compressed in this process.  
    [Datasheet](https://www.tekscan.com/sites/default/files/resources/FLX-Datasheet-A201-RevI.pdf)
 
-4. TCND5000 sensor is a sensor of the suspension PCB that determines the distance covered in a precise way. This tachometer uses a beam of monochromatic light (a visible laser) to reflect from a surface and return to the receiver.
+4. TCND5000 sensor is a sensor of the suspension PCB that determines the distance covered in a precise way. This tachometer uses a beam of monochromatic light (a visible laser) to reflect from a surface and return to the receiver.  
    [Datasheet](https://www.vishay.com/docs/83795/tcnd5000.pdf)
 
 Missing Information:
