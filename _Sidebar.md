@@ -19,6 +19,7 @@
   * Sensors
     * [2021 Handover](https://github.com/Hyp-ed/hyped-2022/wiki/Sensors-2021-Handover)
     * [GpioManager: adding digital output devices](https://github.com/Hyp-ed/hyped-2022/wiki/GpioManager:-adding-digital-output-devices)
+    * [Datasheets](https://github.com/Hyp-ed/hyped-2022/wiki/Data-Sheets-for-Sensors)
   * [State Machine](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine)
     * [High level design](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-High-Level)
     * [Implementation details](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-Implementation-Details)
