@@ -14,7 +14,7 @@ The sensors currently in use on the pod are:
 
 Sensors that need to be implemented (or aren't distinctly labelled):
 
-1. MS5607 pressure sensor which is used to measure ambient pressure within the electronics box. 
+1. MS5607 pressure sensor which is used to measure ambient pressure within the electronics box.  
    [Datasheet](https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5607-02BA03&DocType=Data+Sheet&DocLang=English) 
 
 2. Gems Sensors 3100 pressure sensor for brakes measures the pressure at the pneumatic actuators. The main purpose of monitoring the pressure at actuators is to check for any leakage in the pneumatic system. Normally, the actuators’ pressure is supposed to stay nominal, but in case of a leak, the pressure drops, and consequently, the pod run is forced to abort.  
