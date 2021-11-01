@@ -17,8 +17,7 @@ Before everything else, it updates the motor data and velocity of the vehicle. T
 ### Failure Braking (`kEmergencyBraking`)
 `src/propulsion/controller.cpp`
 
-Quick warning, although it is named `kEmergencyBraking` in the file, it technically uses `kFailureBraking` from the state machine codebase. It immediately stops all processes and sends a QuickStop message.
-
+Quick warning, although it is named `kEmergencyBraking` in the file, it technically uses `kFailureBraking` from the state machine codebase. It sends a message to the motor controllers to stop all processes and logs it in the console.
 ## Telemetry
 
 ## Brakes
