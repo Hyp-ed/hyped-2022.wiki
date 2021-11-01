@@ -21,6 +21,14 @@ Quick warning, although it is named `kEmergencyBraking` in the file, it technica
 
 ## Telemetry
 ### Ready (`kReady`)
+`src/telemetry/main.cpp`
+
+It sends and receive data from the main threads/
+
+### Other states
+`src/telemetry/writer.cpp`
+
+Sends a message.
 ## Brakes
 
 ## Navigation
