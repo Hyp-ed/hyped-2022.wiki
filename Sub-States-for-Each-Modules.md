@@ -32,6 +32,12 @@ Sends a message for each state transition to the client.
 ## Brakes
 
 ## Navigation
+### Calibrating (`kCalibrating`)
+`src/navigation/main.cpp`
+
+Checks whether the navigation module has been initialized, if so, then it calibrates for gravity.
+
+  
 
 ## Sensors
 
