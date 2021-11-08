@@ -2,6 +2,7 @@ To be able to contribute to the Navigation software, you are required to underst
 
 - Accelerometers (we use IMUs for this): [Beginners Guide to Accelerometers](https://www.dimensionengineering.com/info/accelerometers)
 - Kalman Filtering Algorithm:
+    - [Hyped Qualitative Overview](https://drive.google.com/file/d/1O_b8ssNaNsj8gdmELFKaUAnSkmseg_qS/view?usp=sharing) 
     - [Intro Playlist](https://www.youtube.com/playlist?list=PLn8PRpmsu08pzi6EMiYnR-076Mh-q3tWr)
     - [More in-depth reading](https://www.kalmanfilter.net/background.html)
     - [A bit more on the linear algebra involved](https://web.mit.edu/kirtley/kirtley/binlustuff/literature/control/Kalman%20filter.pdf)
