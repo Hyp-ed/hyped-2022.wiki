@@ -116,5 +116,36 @@ Failure Condition: After the above, braking failure (`checkBrakingFailure`) is c
 
 
 ## Sensors
+### Idle (`kReady`), Accelerating (`kAccelerating`), Cruising (`kCruising`), Nominal Braking (`kNominalBraking`)
+`src/sensors/gpio_manager.cpp`
 
+* Nothing is done 
+
+### Failure Stopped (`kFailureStopped`), Emergency Braking (`kEmegencyBraking`)
+`src/sensors/gpio_manager.cpp`
+
+* `clearHP` is called
+* It is logged that Sensors is in a emergency state
+
+### Ready (`kReady`)
+`src/sensors/gpio_manager.cpp`
+
+There are two instances where Sensors acts during Ready:
+1. If there has been a change in battery status from previous then 
+  * `sethp` is called and it is logged that Sensors is ready
+2. When the pod transitions into Ready 
+  * `sethp` is called and it is logged that Sensors is in kReady
+
+### Finished (`kFinished`)
+`src/sensors/gpio_manager.cpp`
+
+* `clearHP` is called
+* It is logged that kFinished is reached 
+
+
+
+
+
+
+ 
 
