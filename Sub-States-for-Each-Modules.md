@@ -96,23 +96,25 @@ Failure Condition: After the above, braking failure (`checkBrakingFailure`) is c
 ### Calibrating (`kCalibrating`)
 `src/navigation/main.cpp`
 
-Checks whether the navigation module has been initialized, if so, then it calibrates for gravity.
+* Checks whether the navigation module has been initialized, if so, then it calibrates for gravity.
 
 ### Accelerating (`kAccelerating`)
 `src/navigation/main.cpp`
 
-Checks if the initial timestamp has been set - if not then a timestamp is initialized for integration and the function to check if the timestamp has been initialized (`setHasInit`) is set to true. 
+* Checks if the initial timestamp has been set
+* If not then a timestamp is initialized for integration and the function to check if the timestamp has been initialized (`setHasInit`) is set to true. 
 
 ### Emergency Braking (`kEmergencyBraking`), Cruising (`kCruising`), Nominal Braking (`kNominalBraking`)
 `src/navigation/main.cpp`
  
-The `navigate` command is used here, which takes acceleration readings from IMU, applies the Kalman filter (*link documentation here*) , integrates and then updates the central data base with new values.
+* The `navigate` command is used here, which takes acceleration readings from IMU, applies the Kalman filter (*link documentation here*) , integrates and then updates the central data base with new values.
 
 ### Other States (`kIdle` and `kReady`)
 `src/navigation/main.cpp`
 
-Only used for transitioning.
+* Only used for transitioning.
 
 
 ## Sensors
+
 
