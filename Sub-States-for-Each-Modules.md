@@ -10,7 +10,7 @@
 * Firstly, it checks if `state_processor` is initialised and if the motor data is ready 
 * If `state_processor` is not initialized, it will initialize motors and send the motor data to the central database
 
-Failure Condition: If `state_processor` is in critical failure after intializing motors, `handleCriticalFailure` is called which sets the running of the current thread to false, makes Propulsion enter critical failure and motor data is updated on the central data base.
+**Failure Condition**: If `state_processor` is in critical failure after intializing motors, `handleCriticalFailure` is called which sets the running of the current thread to false, makes Propulsion enter critical failure and motor data is updated on the central data base.
 
 ### Ready (`kReady`)
 `/src/propulsion/main.cpp`
@@ -58,13 +58,13 @@ Failure Condition: If `state_processor` is in critical failure after intializing
 * {This thread now sleeps for 1000ms as detailed by `kBrakeCommandWaitTime`}
 * Then checks if the brake button for the magnetic and frictional brake are pressed
 
-Failure Condition: After the above, braking failure (`checkBrakingFailure`) is checked for, which is caused by brakes being retracted at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
+**Failure Condition**: After the above, braking failure (`checkBrakingFailure`) is checked for, which is caused by brakes being retracted at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
 
 * If no braking command is given, then it is checked if the brakes are clamped
 * If they are, then brakes are retracted
 * Similar to before, it is checked if the brake button for the magnetic and frictional brake are pressed
 
-Failure Condition: After the above, accelerating failure (`checkAccFailure`) is checked for, which is caused by brakes being clamped at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
+**Failure Condition**: After the above, accelerating failure (`checkAccFailure`) is checked for, which is caused by brakes being clamped at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
 
 ### Calibrating (`kCalibrating`)
 `src/brakes/main.cpp`
@@ -74,12 +74,12 @@ Failure Condition: After the above, accelerating failure (`checkAccFailure`) is 
 * {This thread now sleeps for 1000ms as detailed by kBrakeCommandWaitTime}
 * It is now checked if the brake button for the magnetic and frictional brake are pressed
 
-Failure Condition: After the above, accelerating failure (`checkAccFailure`) is checked for, which is caused by brakes being clamped at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
+**Failure Condition**: After the above, accelerating failure (`checkAccFailure`) is checked for, which is caused by brakes being clamped at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
 
 ### Accelerating (`kAccelerating`), Cruising (`kCruising`)
 `src/brakes/main.cpp`
 
-Failure Condition: Accelerating failure (`checkAccFailure`) is checked for, which is caused by brakes being clamped at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
+**Failure Condition**: Accelerating failure (`checkAccFailure`) is checked for, which is caused by brakes being clamped at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
 
 ### Nominal Braking (`kNominalBraking`), Emergency Braking (`kEmegencyBraking`)
 `src/brakes/main.cpp`
@@ -89,7 +89,7 @@ Failure Condition: Accelerating failure (`checkAccFailure`) is checked for, whic
 * {This thread now sleeps for 1000ms as detailed by `kBrakeCommandWaitTime`}
 * It is now checked if the brake button for the magnetic and frictional brake are pressed
 
-Failure Condition: After the above, braking failure (`checkBrakingFailure`) is checked for, which is caused by brakes being retracted at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
+**Failure Condition**: After the above, braking failure (`checkBrakingFailure`) is checked for, which is caused by brakes being retracted at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
 
 
 ## Navigation
