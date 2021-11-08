@@ -50,22 +50,46 @@ Failure Condition: If `state_processor` is in critical failure after intializing
 * Sends a message for each state transition to the client 
 
 ## Brakes
-### Idle (`kIdle`)
+### Idle (`kIdle`), Finished (`kFinished`)
 `src/brakes/main.cpp`
 
-If a nominal braking command is given, checks if the magnetic and frictional brakes are clamped. If they are not clamped then commands to clamp them are sent. {This thread now sleeps for 1000ms as detailed by `kBrakeCommandWaitTime`}. Then checks if the brake button for the magnetic and frictional brake are pressed. 
+* If a nominal braking command is given, checks if the magnetic and frictional brakes are clamped. 
+* If they are not clamped then commands to clamp them are sent. 
+* {This thread now sleeps for 1000ms as detailed by `kBrakeCommandWaitTime`}.
+* Then checks if the brake button for the magnetic and frictional brake are pressed. 
 
 Failure Condition: After the above, braking failure (`checkBrakingFailure`) is checked for, which is caused by brakes being retracted at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
 
-If no braking command is given, then it is checked if the brakes are clamped. If they are, then brakes are retracted. Similar to before, it is checked if the brake button for the magnetic and frictional brake are pressed. 
+* If no braking command is given, then it is checked if the brakes are clamped. 
+* If they are, then brakes are retracted. 
+* Similar to before, it is checked if the brake button for the magnetic and frictional brake are pressed. 
 
-Failure Condition: After the above, accelerating failure (`checkAccFailure`) is checked for, which is caused by brakes being clamped at this stage.If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
+Failure Condition: After the above, accelerating failure (`checkAccFailure`) is checked for, which is caused by brakes being clamped at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
 
 ### Calibrating (`kCalibrating`)
 `src/brakes/main.cpp`
 
-Checks if the magnetic and frictional brakes are clamped - if so, then they are retracted. It is checked again whether both brakes are unclamped, if so, then Brakes enter the Ready state and updates the central data base with its emergency brakes data. {This thread now sleeps for 1000ms as detailed by kBrakeCommandWaitTime}. It is now checked if the brake button for the magnetic and frictional brake are pressed.
+* Checks if the magnetic and frictional brakes are clamped - if so, then they are retracted. 
+* It is checked again whether both brakes are unclamped, if so, then Brakes enter the Ready state and updates the central data base with its emergency brakes data. 
+* {This thread now sleeps for 1000ms as detailed by kBrakeCommandWaitTime}. 
+* It is now checked if the brake button for the magnetic and frictional brake are pressed.
 
+Failure Condition: After the above, accelerating failure (`checkAccFailure`) is checked for, which is caused by brakes being clamped at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
+
+### Accelerating (`kAccelerating`), Cruising (`kCruising`)
+`src/brakes/main.cpp`
+
+Failure Condition: Accelerating failure (`checkAccFailure`) is checked for, which is caused by brakes being clamped at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
+
+### Nominal Braking (`kNominalBraking`), Emergency Braking (`kEmegencyBraking `)
+`src/brakes/main.cpp`
+
+* Checks whether the magnetic and frictional brakes are clamped 
+* If not, then they are clamped
+* {This thread now sleeps for 1000ms as detailed by `kBrakeCommandWaitTime`}
+* It is now checked if the brake button for the magnetic and frictional brake are pressed
+
+Failure Condition: After the above, braking failure (`checkBrakingFailure`) is checked for, which is caused by brakes being retracted at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
 
 
 ## Navigation
