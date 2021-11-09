@@ -1,10 +1,10 @@
 ## Propulsion
-### Idle (`kIdle`)
+### Idle
 `/src/propulsion/main.cpp`
 
 * Only used for transitioning.
 
-### Calibrating (`kCalibrating`)
+### Calibrating
 `/src/propulsion/main.cpp`
 
 * Firstly, it checks if `state_processor` is initialised and if the motor data is ready 
@@ -12,13 +12,13 @@
 
 **Failure Condition**: If `state_processor` is in critical failure after intializing motors, `handleCriticalFailure` is called which sets the running of the current thread to false, makes Propulsion enter critical failure and motor data is updated on the central data base.
 
-### Ready (`kReady`)
+### Ready
 `/src/propulsion/main.cpp`
 
 * While in Ready, it is checked if the Pod has changed states (`encountered_transition`) 
 * If so, the settings data is sent to motors using `prepareMotors` called by `sendOperationalCommand`
 
-### Acceleration (`kAccelerating`)
+### Acceleration
 `/src/propulsion/main.cpp`
 
 * Before everything else, it updates the motor data and velocity of the vehicle 
@@ -26,20 +26,20 @@
 * The code then sends the target rpm to the motor controllers, therefore accelerate the vehicle
 * If everything is not initialised, a message will appear saying "State Processor not initialised"
 
-### Failure Braking (`kEmergencyBraking`)
+### Failure Braking
 `src/propulsion/main.cpp`
 
 * Quick warning, although it is named `kEmergencyBraking` in the file, it technically uses `kFailureBraking` from the state machine codebase and the switch happens in `main.cpp`
 * It sends a message to the motor controllers to stop all processes and logs it in the console
 
-### Cruising (`kCruising`), Nominal Braking (`kNominalBraking`)
+### Cruising, Nominal Braking
 `src/propulsion/main.cpp`
 
 * In these states, a message is sent to motor controllers to stop all processes and logs it in the console
 
 
 ## Telemetry
-### Ready (`kReady`)
+### Ready
 `src/telemetry/main.cpp`
 
 * It sends and receive data from the main threads
@@ -50,7 +50,7 @@
 * Sends a message for each state transition to the client 
 
 ## Brakes
-### Idle (`kIdle`), Finished (`kFinished`)
+### Idle, Finished
 `src/brakes/main.cpp`
 
 * If a nominal braking command is given, checks if the magnetic and frictional brakes are clamped
@@ -66,7 +66,7 @@
 
 **Failure Condition**: After the above, accelerating failure (`checkAccFailure`) is checked for, which is caused by brakes being clamped at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
 
-### Calibrating (`kCalibrating`)
+### Calibrating
 `src/brakes/main.cpp`
 
 * Checks if the magnetic and frictional brakes are clamped - if so, then they are retracted
@@ -76,12 +76,12 @@
 
 **Failure Condition**: After the above, accelerating failure (`checkAccFailure`) is checked for, which is caused by brakes being clamped at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
 
-### Accelerating (`kAccelerating`), Cruising (`kCruising`)
+### Accelerating, Cruising
 `src/brakes/main.cpp`
 
 **Failure Condition**: Accelerating failure (`checkAccFailure`) is checked for, which is caused by brakes being clamped at this stage. If this condition is met, Brakes enters critical failure and the emergency brakes data is updated on the central data base.
 
-### Nominal Braking (`kNominalBraking`), Emergency Braking (`kEmegencyBraking`)
+### Nominal Braking, Emergency Braking
 `src/brakes/main.cpp`
 
 * Checks whether the magnetic and frictional brakes are clamped 
@@ -93,41 +93,41 @@
 
 
 ## Navigation
-### Calibrating (`kCalibrating`)
+### Calibrating
 `src/navigation/main.cpp`
 
 * Checks whether the navigation module has been initialized, if so, then it calibrates for gravity
 
-### Accelerating (`kAccelerating`)
+### Accelerating
 `src/navigation/main.cpp`
 
 * Checks if the initial timestamp has been set
 * If not then a timestamp is initialized for integration and the function to check if the timestamp has been initialized (`setHasInit`) is set to true 
 
-### Emergency Braking (`kEmergencyBraking`), Cruising (`kCruising`), Nominal Braking (`kNominalBraking`)
+### Emergency Braking, Cruising, Nominal Braking
 `src/navigation/main.cpp`
  
 * The `navigate` command is used here, which takes acceleration readings from IMU, applies the Kalman filter (*link documentation here*) , integrates and then updates the central data base with new values
 
-### Other States (`kIdle` and `kReady`)
+### Other States (Idle and Ready)
 `src/navigation/main.cpp`
 
 * Only used for transitioning
 
 
 ## Sensors
-### Idle (`kReady`), Accelerating (`kAccelerating`), Cruising (`kCruising`), Nominal Braking (`kNominalBraking`)
+### Idle, Accelerating, Cruising, Nominal Braking
 `src/sensors/gpio_manager.cpp`
 
 * Nothing is done 
 
-### Failure Stopped (`kFailureStopped`), Emergency Braking (`kEmegencyBraking`)
+### Failure Stopped, Emergency Braking
 `src/sensors/gpio_manager.cpp`
 
 * `clearHP` is called
 * It is logged that Sensors is in a emergency state
 
-### Ready (`kReady`)
+### Ready
 `src/sensors/gpio_manager.cpp`
 
 There are two instances where Sensors acts during Ready:
@@ -136,7 +136,7 @@ There are two instances where Sensors acts during Ready:
 2. When the pod transitions into Ready 
   * `sethp` is called and it is logged that Sensors is in kReady
 
-### Finished (`kFinished`)
+### Finished
 `src/sensors/gpio_manager.cpp`
 
 * `clearHP` is called
