@@ -7,14 +7,15 @@ At any point in time after turning on power the pod is in exactly one state. Upo
 There are nine states in total, namely 
 
 1. Idle,
-2. Calibrating,
-3. Ready,
-4. Accelerating,
-5. NominalBraking,
-6. Finished,
-7. FailureBraking,
-8. FailureStopped, and
-9. Off. 
+2. Pre-Calibrating,
+3. Calibrating,
+4. Ready,
+5. Accelerating,
+6. NominalBraking,
+7. Finished,
+8. FailureBraking,
+9. FailureStopped, and
+10. Off. 
 
 Of these, there are six *nominal states*, i.e. states that are reached in any successful run, and two *emergency states*, i.e. states that are reached only if an emergency has been reported. There are two ways in which this can happen: either another module has reported an internal failure or the emergency stop command has been received by the telemetry subsystem.
 
