@@ -27,6 +27,10 @@ Of these, there are six *nominal states*, i.e. states that are reached in any su
 
 Let’s consider the nominal behaviour of the pod. After the start of the program and all the systems, the pod is in the Idle state (denoted kIdle for internal communication). In this state software-related initialisation, e.g. telemetry connecting to the base station, is being done. From the Idle state there is one nominal transition. If telemetry has received the command to start calibration and all the modules report that they are done with initialisation, the pod enters the Calibrating state.
 
+## Pre-Calibrating
+
+For @ishan to edit
+
 ## Calibrating
 
 Only three modules are currently known to do any work in the Calibrating (kCalibrating) state: Brakes, Navigation and Motors. These three modules have time to calibrate. The other modules do not require any calibration and thus don’t have anything to do while the pod remains in this state. However, they are required to indicate that they are ready for the run.. This can, in fact, already be done in Idle as any module that is in is ready for the run has to be initialised. Once all the modules signal that calibration has been completed, the pod transitions into the Ready state.
