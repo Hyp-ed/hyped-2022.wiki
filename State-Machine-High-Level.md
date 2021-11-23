@@ -4,7 +4,7 @@ The goal of the state machine system (STM) is to make high level decisions solel
 
 At any point in time after turning on power the pod is in exactly one state. Upon encountering different events like user input, emergencies or changes in navigation data, the pod can transition from one state to the next. Each state can only be entered once and which events may cause a transition depends on the current state.
 
-There are nine states in total, namely 
+There are ten states in total, namely 
 
 1. Idle,
 2. Pre-Calibrating,
