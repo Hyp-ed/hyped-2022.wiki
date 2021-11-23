@@ -29,7 +29,7 @@ Let’s consider the nominal behaviour of the pod. After the start of the progra
 
 ## Pre-Calibrating
 
-For @ishan to edit
+_Draft_
 
 ## Calibrating
 
