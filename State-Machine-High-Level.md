@@ -19,7 +19,7 @@ There are ten states in total, namely
 
 Of these, there are six *nominal states*, i.e. states that are reached in any successful run, and two *emergency states*, i.e. states that are reached only if an emergency has been reported. There are two ways in which this can happen: either another module has reported an internal failure or the emergency stop command has been received by the telemetry subsystem.
 
-[[/images/stm_diagram_v1.1.2.png | height = 800px]]
+[[/images/stm_diagram_v1.1.3.png | height = 800px]]
 
 # Nominal Behaviour
 
