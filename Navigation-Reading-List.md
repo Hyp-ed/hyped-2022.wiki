@@ -1,6 +1,7 @@
 To be able to contribute to the Navigation software, you are required to understand the following concepts:
 
 - Accelerometers (we use IMUs for this): [Beginners Guide to Accelerometers](https://www.dimensionengineering.com/info/accelerometers)
+- Why do we need Kalman Filters? : [Understanding sensor fusion](https://www.youtube.com/watch?v=6qV3YjFppuc)
 - Kalman Filtering Algorithm:
     - [Hyped Qualitative Overview](https://drive.google.com/file/d/1kEyTNwc41MEXpuo5p53dLreKbAf5y6Jg/view?usp=sharing) 
     - [Intro Playlist](https://www.youtube.com/playlist?list=PLn8PRpmsu08pzi6EMiYnR-076Mh-q3tWr)
