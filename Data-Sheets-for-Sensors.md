@@ -7,7 +7,7 @@ The sensors currently in use on the pod are:
    [Datasheet](https://www.ti.com/lit/ds/symlink/lm35.pdf) 
 
 3. Keyence LR-W500 is an optical sensor that reads “stripes” on the wall of the tunnel ( and each stripe is a certain distance away so we can calculate the distance traveled based on how many stripes we passed. Implemented in [gpio_counter.cpp](https://github.com/Hyp-ed/hyped-2022/blob/master/src/sensors/gpio_counter.cpp).  
-    As this is a simple GPIO digital sensor, it only outputs a signal if a "stripe" is detected.
+    As this is a simple GPIO digital sensor, it only outputs a signal if a "stripe" is detected. 
     [Datasheet](https://f.nordiskemedier.dk/2044e5txk16t23ta.pdf)
  
 4. Brake Engagement Sensors are implemented for both the friction and magnetic brakes using 2 push buttons which are mechanically pressed.
