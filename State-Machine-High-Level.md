@@ -4,7 +4,7 @@ The goal of the state machine system (STM) is to make high level decisions solel
 
 At any point in time after turning on power the pod is in exactly one state. Upon encountering different events like user input, emergencies or changes in navigation data, the pod can transition from one state to the next. Each state can only be entered once and which events may cause a transition depends on the current state.
 
-There are twelve states in total, namely 
+There are thirteen states in total, namely 
 
 1. Idle,
 2. Pre-Calibrating,
@@ -12,12 +12,13 @@ There are twelve states in total, namely
 4. Ready,
 5. Accelerating,
 6. PreBraking,
-7. NominalBraking,
-8. Finished,
-9. FailurePreBraking,
-10. FailureBraking,
-11. FailureStopped, and
-12. Off. 
+7. Cruising, 
+8. NominalBraking,
+9. Finished,
+10. FailurePreBraking,
+11. FailureBraking,
+12. FailureStopped, and
+13. Off. 
 
 Of these, there are eight *nominal states*, i.e. states that are reached in any successful run, and three *emergency states*, i.e. states that are reached only if an emergency has been reported. There are two ways in which this can happen: either another module has reported an internal failure or the emergency stop command has been received by the telemetry subsystem.
 
