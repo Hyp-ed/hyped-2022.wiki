@@ -21,6 +21,7 @@
     * [GpioManager: adding digital output devices](https://github.com/Hyp-ed/hyped-2022/wiki/GpioManager:-adding-digital-output-devices)
     * [Datasheets](https://github.com/Hyp-ed/hyped-2022/wiki/Data-Sheets-for-Sensors)
     * [BMS System](https://github.com/Hyp-ed/hyped-2022/wiki/BMS-System)
+    * [DeadManSwitch Gpio Test](https://github.com/Hyp-ed/hyped-2022/wiki/GPIO-Output-Test)
   * [State Machine](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine)
     * [High level design](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-High-Level)
     * [Implementation details](https://github.com/Hyp-ed/hyped-2022/wiki/State-Machine-Implementation-Details)
