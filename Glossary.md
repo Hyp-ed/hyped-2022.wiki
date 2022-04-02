@@ -8,6 +8,7 @@ Alphabetically sorted collection of terms and abbreviations used in the Software
 - __DLIM__/__DSLIM__: _Double-sided LIM_
 - __GPIO__: [_general purpose input/output_](https://en.wikipedia.org/wiki/General-purpose_input/output), hardware communication protocol used by Sensors
 - __I2C__: [_inter-integrated curicuit_](https://en.wikipedia.org/wiki/I%C2%B2C), hardware communication interface used by Sensors
+- __IMD__: [_isolation monitoring device_](https://en.wikipedia.org/wiki/Insulation_monitoring_device)
 - __IMU__: [_inertial measurement unit_](https://en.wikipedia.org/wiki/Inertial_measurement_unit), sensor to measure force and thereby acceleration
 - __IO__ (__I/O__): _input/output_, generally speaking refers to any form of hardware interface
 - __Keyence__: optical sensor that was used to detect stripes on the tunnel wall during SpaceX competitions
