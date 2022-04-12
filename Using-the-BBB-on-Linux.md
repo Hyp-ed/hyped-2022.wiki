@@ -1,4 +1,4 @@
-This guide aims to give a rough but complete overview over the steps required to convert compile and run software on any Beaglebone Black (BBB) using a Linux x86-64 computer. Similar steps may apply to other platforms, in particular WSL.
+This guide aims to give a rough but complete overview over the steps required to compile and run software on any Beaglebone Black (BBB) using a Linux x86-64 computer. Similar steps may apply to other platforms, in particular WSL.
 
 ## Pre-requisities
 
